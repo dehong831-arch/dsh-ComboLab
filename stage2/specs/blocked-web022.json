@@ -1,0 +1,76 @@
+{
+  "schema": "dsh-combo/v1",
+  "id": "blocked",
+  "dshVersion": "0.2.1-rc.5",
+  "browser": {
+    "viewport": {
+      "width": 1280,
+      "height": 800
+    },
+    "locale": "en-US",
+    "theme": "light"
+  },
+  "plugins": [
+    {
+      "id": "A",
+      "name": "dsh-combo-fixture-theme",
+      "version": "1.0.1",
+      "archive": "../fixtures/archives/theme-web022.tgz",
+      "sha256": "0a1f38fe17214c1611da2b52d4d4cd2762b53b13ab45db15453a8e90d3ff797f"
+    },
+    {
+      "id": "B",
+      "name": "dsh-combo-fixture-panel",
+      "version": "1.0.1",
+      "archive": "../fixtures/archives/panel-web022.tgz",
+      "sha256": "f89ac13ea7f33c57c3f6857b862abc23fa0512c8ba221aa6b2e8a806d09e68ff"
+    }
+  ],
+  "checks": [
+    {
+      "id": "theme-visible",
+      "requires": [
+        "A"
+      ],
+      "action": "expectVisible",
+      "testId": "fixture-theme-overlay"
+    },
+    {
+      "id": "theme-toggle-actionable",
+      "requires": [
+        "A"
+      ],
+      "action": "expectActionable",
+      "testId": "fixture-theme-toggle"
+    },
+    {
+      "id": "open-panel",
+      "requires": [
+        "B"
+      ],
+      "action": "click",
+      "testId": "fixture-open-panel"
+    },
+    {
+      "id": "panel-button-visible",
+      "requires": [
+        "B"
+      ],
+      "action": "expectVisible",
+      "testId": "fixture-panel-button"
+    },
+    {
+      "id": "panel-receives-click",
+      "requires": [
+        "B"
+      ],
+      "action": "expectActionable",
+      "testId": "fixture-panel-button"
+    },
+    {
+      "id": "final-view",
+      "requires": [],
+      "action": "screenshot"
+    }
+  ]
+}

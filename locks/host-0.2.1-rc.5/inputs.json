@@ -1,0 +1,80 @@
+{
+  "kind": "host",
+  "node": "24.20.0",
+  "commands": [
+    {
+      "name": "npm-version",
+      "exitCode": 0,
+      "signal": null
+    },
+    {
+      "name": "dsh-metadata",
+      "exitCode": 0,
+      "signal": null
+    },
+    {
+      "name": "dsh-pack",
+      "exitCode": 0,
+      "signal": null
+    },
+    {
+      "name": "exe.win32-x64-metadata",
+      "exitCode": 0,
+      "signal": null
+    },
+    {
+      "name": "exe.win32-x64-pack",
+      "exitCode": 0,
+      "signal": null
+    },
+    {
+      "name": "npm-install",
+      "exitCode": 0,
+      "signal": null
+    },
+    {
+      "name": "dsh-version",
+      "exitCode": 0,
+      "signal": null
+    },
+    {
+      "name": "pnpm-version",
+      "exitCode": 0,
+      "signal": null
+    },
+    {
+      "name": "dsh-help",
+      "exitCode": 0,
+      "signal": null
+    },
+    {
+      "name": "plugin-help",
+      "exitCode": 0,
+      "signal": null
+    }
+  ],
+  "inputs": [
+    {
+      "name": "@deepseek-ai/dsh",
+      "version": "0.2.1-rc.5",
+      "file": "artifacts/dsh-0.2.1-rc.5.tgz",
+      "bytes": 25131,
+      "url": "https://registry.npmjs.org/@deepseek-ai/dsh/-/dsh-0.2.1-rc.5.tgz",
+      "integrity": "sha512-WkyJZv4zl9sCAxSzRctGm58m0rilGqwR6pniBiLOz5CPDfHfDuAUicg0AAazXI7oj/Cph6/cjNTncA/rpLTXpw==",
+      "sha256": "60987566f19e0ded1f7918c00a65c19c56ea25f5977ee0bfd5697c5c113ec4e1"
+    },
+    {
+      "name": "@pnpm/exe.win32-x64",
+      "version": "12.4.2",
+      "file": "artifacts/exe.win32-x64-12.4.2.tgz",
+      "bytes": 19967196,
+      "url": "https://registry.npmjs.org/@pnpm/exe.win32-x64/-/exe.win32-x64-12.4.2.tgz",
+      "integrity": "sha512-+xGoeE0g55ztWvl8i5QqdmNfW3nIrTVcoQrNshEOwxthm9Ag48oXton3uxOA3/SANyz5AXexEjj2KO20NnOrEw==",
+      "sha256": "d39763e5e85a028fc710df547dcd102b857add88f01e27321916fad13656cb00"
+    }
+  ],
+  "npm": "11.19.0",
+  "lockSha256": "c184053be24ce65eff7346fab0d3e0793d7add913381875753341d378068bdd3",
+  "status": "sealed",
+  "scratchRemoved": true
+}

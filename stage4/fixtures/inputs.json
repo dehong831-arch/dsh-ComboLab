@@ -1,0 +1,49 @@
+{
+  "schema": "dsh-combo-stage4-inputs/v1",
+  "files": [
+    {
+      "id": "A",
+      "name": "dsh-combo-fixture-theme",
+      "version": "1.0.0",
+      "file": "../../stage2/fixtures/archives/theme.tgz",
+      "source": "stage2-sealed-local-fixture",
+      "sourcePath": "../../stage2/specs/blocked.json",
+      "bytes": 1042,
+      "sha256": "1add8e2b7da0a8d43cb651cc75d2034f5bc85d3cb04261e1200a710000658f3c",
+      "integrity": "sha512-NL0eGMpUm0OE4cwBdTCDYSSbGpsIy+S6ws6ICxB7y47mzJz6K3hryCF2tLtFjax1uWFVYKg9fDng0qgXP5uo6w=="
+    },
+    {
+      "id": "C",
+      "name": "dsh-combo-fixture-marker-c",
+      "version": "1.0.0",
+      "file": "archives/c.tgz",
+      "source": "stage4-synthetic-local-fixture",
+      "sourcePath": "src/c",
+      "bytes": 561,
+      "sha256": "a974a71c4103a1cbe423b463aec3240616ad7b6a1e443e22b7fd7d51dfd38548",
+      "integrity": "sha512-TPyhlA/sGwZ+V4idqQ9cRaGTkxrwyyLW2nbuLaO9o3o86W2/IvKKrqis+QzHLuw/0B3bttcgJJq3N9Kxf6cilw=="
+    },
+    {
+      "id": "D",
+      "name": "dsh-combo-fixture-marker-d",
+      "version": "1.0.0",
+      "file": "archives/d.tgz",
+      "source": "stage4-synthetic-local-fixture",
+      "sourcePath": "src/d",
+      "bytes": 561,
+      "sha256": "cc6f5f5e04479268fcbffa264a04ce1240af4353bc8bd6dbd64a42f152fa8cec",
+      "integrity": "sha512-beh5UClyd6hbWU3LU2yPaA3yBim/BIX/20DDFjDg81VkepRTbhklHAEl9y9/X6gZ5W1gk8Ah+M/MN6zkDb8P2g=="
+    },
+    {
+      "id": "B",
+      "name": "dsh-combo-fixture-panel",
+      "version": "1.0.0",
+      "file": "../../stage2/fixtures/archives/panel.tgz",
+      "source": "stage2-sealed-local-fixture",
+      "sourcePath": "../../stage2/specs/blocked.json",
+      "bytes": 912,
+      "sha256": "62c90b4229472a95eb18d0f440e89a9bca1daaf768fc31a45fe15a4e88bdd9e1",
+      "integrity": "sha512-yKiFH/F0+qeTveqJOxUL7npmy3T/e1LF+FC6DFvM7Ods57f/qyZUVYocxRbTcuFYoorLYm7VZkiayIaL3d9hAA=="
+    }
+  ]
+}

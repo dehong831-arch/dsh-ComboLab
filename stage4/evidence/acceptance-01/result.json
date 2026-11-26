@@ -1,0 +1,804 @@
+{
+  "schema": "dsh-combo-stage4-result/v1",
+  "mode": "reduce",
+  "verdict": "candidate",
+  "stopReason": "cleanup-unverified",
+  "exitCode": 3,
+  "expectedFingerprint": {
+    "stage": "ui-checks",
+    "checkId": "panel-receives-click",
+    "category": "pointer-events-intercepted",
+    "blocker": "fixture-theme-overlay"
+  },
+  "candidate": [
+    "A",
+    "D",
+    "B"
+  ],
+  "runs": [
+    {
+      "label": "smoke",
+      "repeat": 1,
+      "orderedIds": [],
+      "fingerprint": null,
+      "screenshots": [
+        "smoke-1-final-view.png"
+      ],
+      "install": {
+        "actualOrder": []
+      },
+      "outcome": {
+        "kind": "smoke-passed"
+      },
+      "checks": [
+        {
+          "id": "panel-receives-click",
+          "status": "skipped",
+          "reason": "plugin-not-enabled"
+        }
+      ],
+      "cleanup": {
+        "status": "passed",
+        "tempRemoved": true,
+        "forced": false,
+        "pids": [
+          {
+            "gone": true
+          },
+          {
+            "gone": true
+          },
+          {
+            "gone": true
+          },
+          {
+            "gone": true
+          }
+        ],
+        "remainingOwnedPids": [],
+        "errors": [],
+        "ports": [
+          {
+            "kind": "dsh-http",
+            "result": "ECONNREFUSED"
+          },
+          {
+            "kind": "playwright-control-ws",
+            "result": "ECONNREFUSED"
+          }
+        ]
+      }
+    },
+    {
+      "label": "full",
+      "repeat": 1,
+      "orderedIds": [
+        "A",
+        "C",
+        "D",
+        "B"
+      ],
+      "fingerprint": {
+        "stage": "ui-checks",
+        "checkId": "panel-receives-click",
+        "category": "pointer-events-intercepted",
+        "blocker": "fixture-theme-overlay"
+      },
+      "screenshots": [
+        "full-1-final-view.png"
+      ],
+      "install": {
+        "actualOrder": [
+          "A",
+          "C",
+          "D",
+          "B"
+        ]
+      },
+      "outcome": {
+        "kind": "reproduced"
+      },
+      "checks": [
+        {
+          "id": "panel-receives-click",
+          "status": "failed"
+        }
+      ],
+      "cleanup": {
+        "status": "passed",
+        "tempRemoved": true,
+        "forced": false,
+        "pids": [
+          {
+            "gone": true
+          },
+          {
+            "gone": true
+          },
+          {
+            "gone": true
+          },
+          {
+            "gone": true
+          },
+          {
+            "gone": true
+          },
+          {
+            "gone": true
+          },
+          {
+            "gone": true
+          },
+          {
+            "gone": true
+          }
+        ],
+        "remainingOwnedPids": [],
+        "errors": [],
+        "ports": [
+          {
+            "kind": "dsh-http",
+            "result": "ECONNREFUSED"
+          },
+          {
+            "kind": "playwright-control-ws",
+            "result": "ECONNREFUSED"
+          }
+        ]
+      }
+    },
+    {
+      "label": "full",
+      "repeat": 2,
+      "orderedIds": [
+        "A",
+        "C",
+        "D",
+        "B"
+      ],
+      "fingerprint": {
+        "stage": "ui-checks",
+        "checkId": "panel-receives-click",
+        "category": "pointer-events-intercepted",
+        "blocker": "fixture-theme-overlay"
+      },
+      "screenshots": [
+        "full-2-final-view.png"
+      ],
+      "install": {
+        "actualOrder": [
+          "A",
+          "C",
+          "D",
+          "B"
+        ]
+      },
+      "outcome": {
+        "kind": "reproduced"
+      },
+      "checks": [
+        {
+          "id": "panel-receives-click",
+          "status": "failed"
+        }
+      ],
+      "cleanup": {
+        "status": "passed",
+        "tempRemoved": true,
+        "forced": false,
+        "pids": [
+          {
+            "gone": true
+          },
+          {
+            "gone": true
+          },
+          {
+            "gone": true
+          },
+          {
+            "gone": true
+          },
+          {
+            "gone": true
+          },
+          {
+            "gone": true
+          },
+          {
+            "gone": true
+          },
+          {
+            "gone": true
+          }
+        ],
+        "remainingOwnedPids": [],
+        "errors": [],
+        "ports": [
+          {
+            "kind": "dsh-http",
+            "result": "ECONNREFUSED"
+          },
+          {
+            "kind": "playwright-control-ws",
+            "result": "ECONNREFUSED"
+          }
+        ]
+      }
+    },
+    {
+      "label": "delete-1-A",
+      "repeat": 1,
+      "orderedIds": [
+        "C",
+        "D",
+        "B"
+      ],
+      "fingerprint": null,
+      "screenshots": [
+        "delete-1-A-1-final-view.png"
+      ],
+      "install": {
+        "actualOrder": [
+          "C",
+          "D",
+          "B"
+        ]
+      },
+      "outcome": {
+        "kind": "not-reproduced"
+      },
+      "checks": [
+        {
+          "id": "panel-receives-click",
+          "status": "pass"
+        }
+      ],
+      "cleanup": {
+        "status": "passed",
+        "tempRemoved": true,
+        "forced": false,
+        "pids": [
+          {
+            "gone": true
+          },
+          {
+            "gone": true
+          },
+          {
+            "gone": true
+          },
+          {
+            "gone": true
+          },
+          {
+            "gone": true
+          },
+          {
+            "gone": true
+          },
+          {
+            "gone": true
+          }
+        ],
+        "remainingOwnedPids": [],
+        "errors": [],
+        "ports": [
+          {
+            "kind": "dsh-http",
+            "result": "ECONNREFUSED"
+          },
+          {
+            "kind": "playwright-control-ws",
+            "result": "ECONNREFUSED"
+          }
+        ]
+      }
+    },
+    {
+      "label": "delete-1-A",
+      "repeat": 2,
+      "orderedIds": [
+        "C",
+        "D",
+        "B"
+      ],
+      "fingerprint": null,
+      "screenshots": [
+        "delete-1-A-2-final-view.png"
+      ],
+      "install": {
+        "actualOrder": [
+          "C",
+          "D",
+          "B"
+        ]
+      },
+      "outcome": {
+        "kind": "not-reproduced"
+      },
+      "checks": [
+        {
+          "id": "panel-receives-click",
+          "status": "pass"
+        }
+      ],
+      "cleanup": {
+        "status": "passed",
+        "tempRemoved": true,
+        "forced": false,
+        "pids": [
+          {
+            "gone": true
+          },
+          {
+            "gone": true
+          },
+          {
+            "gone": true
+          },
+          {
+            "gone": true
+          },
+          {
+            "gone": true
+          },
+          {
+            "gone": true
+          },
+          {
+            "gone": true
+          }
+        ],
+        "remainingOwnedPids": [],
+        "errors": [],
+        "ports": [
+          {
+            "kind": "dsh-http",
+            "result": "ECONNREFUSED"
+          },
+          {
+            "kind": "playwright-control-ws",
+            "result": "ECONNREFUSED"
+          }
+        ]
+      }
+    },
+    {
+      "label": "delete-2-C",
+      "repeat": 1,
+      "orderedIds": [
+        "A",
+        "D",
+        "B"
+      ],
+      "fingerprint": {
+        "stage": "ui-checks",
+        "checkId": "panel-receives-click",
+        "category": "pointer-events-intercepted",
+        "blocker": "fixture-theme-overlay"
+      },
+      "screenshots": [
+        "delete-2-C-1-final-view.png"
+      ],
+      "install": {
+        "actualOrder": [
+          "A",
+          "D",
+          "B"
+        ]
+      },
+      "outcome": {
+        "kind": "reproduced"
+      },
+      "checks": [
+        {
+          "id": "panel-receives-click",
+          "status": "failed"
+        }
+      ],
+      "cleanup": {
+        "status": "passed",
+        "tempRemoved": true,
+        "forced": false,
+        "pids": [
+          {
+            "gone": true
+          },
+          {
+            "gone": true
+          },
+          {
+            "gone": true
+          },
+          {
+            "gone": true
+          },
+          {
+            "gone": true
+          },
+          {
+            "gone": true
+          },
+          {
+            "gone": true
+          }
+        ],
+        "remainingOwnedPids": [],
+        "errors": [],
+        "ports": [
+          {
+            "kind": "dsh-http",
+            "result": "ECONNREFUSED"
+          },
+          {
+            "kind": "playwright-control-ws",
+            "result": "ECONNREFUSED"
+          }
+        ]
+      }
+    },
+    {
+      "label": "delete-2-C",
+      "repeat": 2,
+      "orderedIds": [
+        "A",
+        "D",
+        "B"
+      ],
+      "fingerprint": {
+        "stage": "ui-checks",
+        "checkId": "panel-receives-click",
+        "category": "pointer-events-intercepted",
+        "blocker": "fixture-theme-overlay"
+      },
+      "screenshots": [
+        "delete-2-C-2-final-view.png"
+      ],
+      "install": {
+        "actualOrder": [
+          "A",
+          "D",
+          "B"
+        ]
+      },
+      "outcome": {
+        "kind": "reproduced"
+      },
+      "checks": [
+        {
+          "id": "panel-receives-click",
+          "status": "failed"
+        }
+      ],
+      "cleanup": {
+        "status": "passed",
+        "tempRemoved": true,
+        "forced": false,
+        "pids": [
+          {
+            "gone": true
+          },
+          {
+            "gone": true
+          },
+          {
+            "gone": true
+          },
+          {
+            "gone": true
+          },
+          {
+            "gone": true
+          },
+          {
+            "gone": true
+          },
+          {
+            "gone": true
+          }
+        ],
+        "remainingOwnedPids": [],
+        "errors": [],
+        "ports": [
+          {
+            "kind": "dsh-http",
+            "result": "ECONNREFUSED"
+          },
+          {
+            "kind": "playwright-control-ws",
+            "result": "ECONNREFUSED"
+          }
+        ]
+      }
+    },
+    {
+      "label": "delete-3-A",
+      "repeat": 1,
+      "orderedIds": [
+        "D",
+        "B"
+      ],
+      "fingerprint": null,
+      "screenshots": [
+        "delete-3-A-1-final-view.png"
+      ],
+      "install": {
+        "actualOrder": [
+          "D",
+          "B"
+        ]
+      },
+      "outcome": {
+        "kind": "not-reproduced"
+      },
+      "checks": [
+        {
+          "id": "panel-receives-click",
+          "status": "pass"
+        }
+      ],
+      "cleanup": {
+        "status": "passed",
+        "tempRemoved": true,
+        "forced": false,
+        "pids": [
+          {
+            "gone": true
+          },
+          {
+            "gone": true
+          },
+          {
+            "gone": true
+          },
+          {
+            "gone": true
+          },
+          {
+            "gone": true
+          },
+          {
+            "gone": true
+          }
+        ],
+        "remainingOwnedPids": [],
+        "errors": [],
+        "ports": [
+          {
+            "kind": "dsh-http",
+            "result": "ECONNREFUSED"
+          },
+          {
+            "kind": "playwright-control-ws",
+            "result": "ECONNREFUSED"
+          }
+        ]
+      }
+    },
+    {
+      "label": "delete-3-A",
+      "repeat": 2,
+      "orderedIds": [
+        "D",
+        "B"
+      ],
+      "fingerprint": null,
+      "screenshots": [
+        "delete-3-A-2-final-view.png"
+      ],
+      "install": {
+        "actualOrder": [
+          "D",
+          "B"
+        ]
+      },
+      "outcome": {
+        "kind": "not-reproduced"
+      },
+      "checks": [
+        {
+          "id": "panel-receives-click",
+          "status": "pass"
+        }
+      ],
+      "cleanup": {
+        "status": "passed",
+        "tempRemoved": true,
+        "forced": false,
+        "pids": [
+          {
+            "gone": true
+          },
+          {
+            "gone": true
+          },
+          {
+            "gone": true
+          },
+          {
+            "gone": true
+          },
+          {
+            "gone": true
+          },
+          {
+            "gone": true
+          }
+        ],
+        "remainingOwnedPids": [],
+        "errors": [],
+        "ports": [
+          {
+            "kind": "dsh-http",
+            "result": "ECONNREFUSED"
+          },
+          {
+            "kind": "playwright-control-ws",
+            "result": "ECONNREFUSED"
+          }
+        ]
+      }
+    },
+    {
+      "label": "delete-4-D",
+      "repeat": 1,
+      "orderedIds": [
+        "A",
+        "B"
+      ],
+      "fingerprint": {
+        "stage": "ui-checks",
+        "checkId": "panel-receives-click",
+        "category": "pointer-events-intercepted",
+        "blocker": "fixture-theme-overlay"
+      },
+      "screenshots": [
+        "delete-4-D-1-final-view.png"
+      ],
+      "install": {
+        "actualOrder": [
+          "A",
+          "B"
+        ]
+      },
+      "outcome": {
+        "kind": "reproduced"
+      },
+      "checks": [
+        {
+          "id": "panel-receives-click",
+          "status": "failed"
+        }
+      ],
+      "cleanup": {
+        "status": "passed",
+        "tempRemoved": true,
+        "forced": false,
+        "pids": [
+          {
+            "gone": true
+          },
+          {
+            "gone": true
+          },
+          {
+            "gone": true
+          },
+          {
+            "gone": true
+          },
+          {
+            "gone": true
+          },
+          {
+            "gone": true
+          }
+        ],
+        "remainingOwnedPids": [],
+        "errors": [],
+        "ports": [
+          {
+            "kind": "dsh-http",
+            "result": "ECONNREFUSED"
+          },
+          {
+            "kind": "playwright-control-ws",
+            "result": "ECONNREFUSED"
+          }
+        ]
+      }
+    },
+    {
+      "label": "delete-4-D",
+      "repeat": 2,
+      "orderedIds": [
+        "A",
+        "B"
+      ],
+      "fingerprint": {
+        "stage": "ui-checks",
+        "checkId": "panel-receives-click",
+        "category": "pointer-events-intercepted",
+        "blocker": "fixture-theme-overlay"
+      },
+      "screenshots": [
+        "delete-4-D-2-final-view.png"
+      ],
+      "install": {
+        "actualOrder": [
+          "A",
+          "B"
+        ]
+      },
+      "outcome": {
+        "kind": "cleanup-unverified"
+      },
+      "checks": [
+        {
+          "id": "panel-receives-click",
+          "status": "failed"
+        }
+      ],
+      "cleanup": {
+        "status": "failed",
+        "tempRemoved": false,
+        "forced": false,
+        "pids": [
+          {
+            "gone": true
+          },
+          {
+            "gone": true
+          },
+          {
+            "gone": true
+          },
+          {
+            "gone": true
+          },
+          {
+            "gone": true
+          },
+          {
+            "gone": true
+          }
+        ],
+        "remainingOwnedPids": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "errors": [
+          null,
+          null
+        ],
+        "ports": [
+          {
+            "kind": "dsh-http",
+            "result": "ECONNREFUSED"
+          },
+          {
+            "kind": "playwright-control-ws",
+            "result": "ECONNREFUSED"
+          }
+        ]
+      }
+    }
+  ]
+}

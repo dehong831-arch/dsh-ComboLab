@@ -1,0 +1,60 @@
+{
+  "version": "0.2.1-rc.5",
+  "commands": [
+    {
+      "name": "web-template",
+      "args": [
+        "--profile",
+        "combo-final-probe",
+        "--from-default-profile",
+        "web",
+        "--dump-config"
+      ],
+      "code": 0
+    },
+    {
+      "name": "A",
+      "args": [
+        "--profile",
+        "combo-final-probe",
+        "--patch",
+        "a.yml",
+        "--dump-config"
+      ],
+      "code": 0,
+      "overlay": "from-a"
+    },
+    {
+      "name": "A+B",
+      "args": [
+        "--profile",
+        "combo-final-probe",
+        "--patch",
+        "a.yml",
+        "--patch",
+        "b.yml",
+        "--dump-config"
+      ],
+      "code": 0,
+      "overlay": "from-b"
+    },
+    {
+      "name": "B+A",
+      "args": [
+        "--profile",
+        "combo-final-probe",
+        "--patch",
+        "b.yml",
+        "--patch",
+        "a.yml",
+        "--dump-config"
+      ],
+      "code": 0,
+      "overlay": "from-a"
+    }
+  ],
+  "manifestBefore": "63db708763c014f25e822bf629819ff672b35b6c1ac4b2e8162f5bf40266271a",
+  "manifestAfter": "63db708763c014f25e822bf629819ff672b35b6c1ac4b2e8162f5bf40266271a",
+  "status": "pass",
+  "tempRemoved": true
+}

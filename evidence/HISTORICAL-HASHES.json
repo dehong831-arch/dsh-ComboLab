@@ -1,0 +1,337 @@
+[
+  {
+    "path": "stage4/evidence/acceptance-02/smoke-1-final-view.png",
+    "originalSha256": "a73a0c2f50c4590ce5d55f70a92fc672f7dca6b6adb91ce0fa11b37ad4da793c",
+    "publicSha256": "a73a0c2f50c4590ce5d55f70a92fc672f7dca6b6adb91ce0fa11b37ad4da793c",
+    "sourceChunks": [
+      "IDAT",
+      "IEND",
+      "IHDR"
+    ]
+  },
+  {
+    "path": "stage4/evidence/acceptance-02/full-1-final-view.png",
+    "originalSha256": "962dc4d5ca07ae766a1c922876ae3d12685d67f1eb5d0ef83720b6f2f195ab31",
+    "publicSha256": "962dc4d5ca07ae766a1c922876ae3d12685d67f1eb5d0ef83720b6f2f195ab31",
+    "sourceChunks": [
+      "IDAT",
+      "IEND",
+      "IHDR"
+    ]
+  },
+  {
+    "path": "stage4/evidence/acceptance-02/full-2-final-view.png",
+    "originalSha256": "962dc4d5ca07ae766a1c922876ae3d12685d67f1eb5d0ef83720b6f2f195ab31",
+    "publicSha256": "962dc4d5ca07ae766a1c922876ae3d12685d67f1eb5d0ef83720b6f2f195ab31",
+    "sourceChunks": [
+      "IDAT",
+      "IEND",
+      "IHDR"
+    ]
+  },
+  {
+    "path": "stage4/evidence/acceptance-02/delete-1-A-1-final-view.png",
+    "originalSha256": "dae34eb85d2d2c39471fd6dd8909d4065ec99ca73e310e7a41c81b642cb086bc",
+    "publicSha256": "dae34eb85d2d2c39471fd6dd8909d4065ec99ca73e310e7a41c81b642cb086bc",
+    "sourceChunks": [
+      "IDAT",
+      "IEND",
+      "IHDR"
+    ]
+  },
+  {
+    "path": "stage4/evidence/acceptance-02/delete-1-A-2-final-view.png",
+    "originalSha256": "dae34eb85d2d2c39471fd6dd8909d4065ec99ca73e310e7a41c81b642cb086bc",
+    "publicSha256": "dae34eb85d2d2c39471fd6dd8909d4065ec99ca73e310e7a41c81b642cb086bc",
+    "sourceChunks": [
+      "IDAT",
+      "IEND",
+      "IHDR"
+    ]
+  },
+  {
+    "path": "stage4/evidence/acceptance-02/delete-2-C-1-final-view.png",
+    "originalSha256": "962dc4d5ca07ae766a1c922876ae3d12685d67f1eb5d0ef83720b6f2f195ab31",
+    "publicSha256": "962dc4d5ca07ae766a1c922876ae3d12685d67f1eb5d0ef83720b6f2f195ab31",
+    "sourceChunks": [
+      "IDAT",
+      "IEND",
+      "IHDR"
+    ]
+  },
+  {
+    "path": "stage4/evidence/acceptance-02/delete-2-C-2-final-view.png",
+    "originalSha256": "962dc4d5ca07ae766a1c922876ae3d12685d67f1eb5d0ef83720b6f2f195ab31",
+    "publicSha256": "962dc4d5ca07ae766a1c922876ae3d12685d67f1eb5d0ef83720b6f2f195ab31",
+    "sourceChunks": [
+      "IDAT",
+      "IEND",
+      "IHDR"
+    ]
+  },
+  {
+    "path": "stage4/evidence/acceptance-02/delete-3-A-1-final-view.png",
+    "originalSha256": "683869a6cf9e64ad71f7fbc93d143293a3053d9d2d9244abffe325262c6eb3ca",
+    "publicSha256": "683869a6cf9e64ad71f7fbc93d143293a3053d9d2d9244abffe325262c6eb3ca",
+    "sourceChunks": [
+      "IDAT",
+      "IEND",
+      "IHDR"
+    ]
+  },
+  {
+    "path": "stage4/evidence/acceptance-02/delete-3-A-2-final-view.png",
+    "originalSha256": "dae34eb85d2d2c39471fd6dd8909d4065ec99ca73e310e7a41c81b642cb086bc",
+    "publicSha256": "dae34eb85d2d2c39471fd6dd8909d4065ec99ca73e310e7a41c81b642cb086bc",
+    "sourceChunks": [
+      "IDAT",
+      "IEND",
+      "IHDR"
+    ]
+  },
+  {
+    "path": "stage4/evidence/acceptance-02/delete-4-D-1-final-view.png",
+    "originalSha256": "962dc4d5ca07ae766a1c922876ae3d12685d67f1eb5d0ef83720b6f2f195ab31",
+    "publicSha256": "962dc4d5ca07ae766a1c922876ae3d12685d67f1eb5d0ef83720b6f2f195ab31",
+    "sourceChunks": [
+      "IDAT",
+      "IEND",
+      "IHDR"
+    ]
+  },
+  {
+    "path": "stage4/evidence/acceptance-02/delete-4-D-2-final-view.png",
+    "originalSha256": "962dc4d5ca07ae766a1c922876ae3d12685d67f1eb5d0ef83720b6f2f195ab31",
+    "publicSha256": "962dc4d5ca07ae766a1c922876ae3d12685d67f1eb5d0ef83720b6f2f195ab31",
+    "sourceChunks": [
+      "IDAT",
+      "IEND",
+      "IHDR"
+    ]
+  },
+  {
+    "path": "stage4/evidence/acceptance-02/delete-5-A-1-final-view.png",
+    "originalSha256": "5fe6e61f0aa9dd58fcaeeac02af17e43d1ed58d5d477ae0aec544e0310127467",
+    "publicSha256": "5fe6e61f0aa9dd58fcaeeac02af17e43d1ed58d5d477ae0aec544e0310127467",
+    "sourceChunks": [
+      "IDAT",
+      "IEND",
+      "IHDR"
+    ]
+  },
+  {
+    "path": "stage4/evidence/acceptance-02/delete-5-A-2-final-view.png",
+    "originalSha256": "5fe6e61f0aa9dd58fcaeeac02af17e43d1ed58d5d477ae0aec544e0310127467",
+    "publicSha256": "5fe6e61f0aa9dd58fcaeeac02af17e43d1ed58d5d477ae0aec544e0310127467",
+    "sourceChunks": [
+      "IDAT",
+      "IEND",
+      "IHDR"
+    ]
+  },
+  {
+    "path": "stage4/evidence/acceptance-02/delete-6-B-1-final-view.png",
+    "originalSha256": "1f12bef08d5cd6bad112e89655faf5ef8db20641f9cb3aa9277b8300ce4e4712",
+    "publicSha256": "1f12bef08d5cd6bad112e89655faf5ef8db20641f9cb3aa9277b8300ce4e4712",
+    "sourceChunks": [
+      "IDAT",
+      "IEND",
+      "IHDR"
+    ]
+  },
+  {
+    "path": "stage4/evidence/acceptance-02/delete-6-B-2-final-view.png",
+    "originalSha256": "1f12bef08d5cd6bad112e89655faf5ef8db20641f9cb3aa9277b8300ce4e4712",
+    "publicSha256": "1f12bef08d5cd6bad112e89655faf5ef8db20641f9cb3aa9277b8300ce4e4712",
+    "sourceChunks": [
+      "IDAT",
+      "IEND",
+      "IHDR"
+    ]
+  },
+  {
+    "path": "stage4/evidence/acceptance-02/verify-1-A-1-final-view.png",
+    "originalSha256": "5fe6e61f0aa9dd58fcaeeac02af17e43d1ed58d5d477ae0aec544e0310127467",
+    "publicSha256": "5fe6e61f0aa9dd58fcaeeac02af17e43d1ed58d5d477ae0aec544e0310127467",
+    "sourceChunks": [
+      "IDAT",
+      "IEND",
+      "IHDR"
+    ]
+  },
+  {
+    "path": "stage4/evidence/acceptance-02/verify-1-A-2-final-view.png",
+    "originalSha256": "9edc1126591f8294ec412555ed624e8c77d461ea2d5a18f42197e91e6ff66aed",
+    "publicSha256": "9edc1126591f8294ec412555ed624e8c77d461ea2d5a18f42197e91e6ff66aed",
+    "sourceChunks": [
+      "IDAT",
+      "IEND",
+      "IHDR"
+    ]
+  },
+  {
+    "path": "stage4/evidence/acceptance-02/verify-2-B-1-final-view.png",
+    "originalSha256": "27a342accf20863ebadd1758f509e943ac1fea1072f36542de4009d1175daecc",
+    "publicSha256": "27a342accf20863ebadd1758f509e943ac1fea1072f36542de4009d1175daecc",
+    "sourceChunks": [
+      "IDAT",
+      "IEND",
+      "IHDR"
+    ]
+  },
+  {
+    "path": "stage4/evidence/acceptance-02/verify-2-B-2-final-view.png",
+    "originalSha256": "0203b6355d74a44e44207fd813a16fd6a1f737ce56c70b2e56d509fbd2d737db",
+    "publicSha256": "0203b6355d74a44e44207fd813a16fd6a1f737ce56c70b2e56d509fbd2d737db",
+    "sourceChunks": [
+      "IDAT",
+      "IEND",
+      "IHDR"
+    ]
+  },
+  {
+    "path": "stage4/evidence/acceptance-02/result.json",
+    "originalSha256": "0d08f9fd162dc7e596befbcecbfb6ce11767baabb1386cf330955b7dfe79a408",
+    "publicSha256": "673b41c73593a8142b1c6deca1616e0aa8aeb39df29e21eeffd48bdc53ce4766"
+  },
+  {
+    "path": "stage4/evidence/blocked-plus-ylejrs/replay-1-final-view.png",
+    "originalSha256": "962dc4d5ca07ae766a1c922876ae3d12685d67f1eb5d0ef83720b6f2f195ab31",
+    "publicSha256": "962dc4d5ca07ae766a1c922876ae3d12685d67f1eb5d0ef83720b6f2f195ab31",
+    "sourceChunks": [
+      "IDAT",
+      "IEND",
+      "IHDR"
+    ]
+  },
+  {
+    "path": "stage4/evidence/blocked-plus-ylejrs/replay-2-final-view.png",
+    "originalSha256": "962dc4d5ca07ae766a1c922876ae3d12685d67f1eb5d0ef83720b6f2f195ab31",
+    "publicSha256": "962dc4d5ca07ae766a1c922876ae3d12685d67f1eb5d0ef83720b6f2f195ab31",
+    "sourceChunks": [
+      "IDAT",
+      "IEND",
+      "IHDR"
+    ]
+  },
+  {
+    "path": "stage4/evidence/blocked-plus-ylejrs/result.json",
+    "originalSha256": "f494ea7b08b8cbd0e06b341f3d4c63f5606559579945c9522d54b3cb53703cce",
+    "publicSha256": "8029fc1ee0818a6cd9a59ddc1d024dee665357c1e05d5808825db5a17d86aadb"
+  },
+  {
+    "path": "stage4/evidence/acceptance-01/smoke-1-final-view.png",
+    "originalSha256": "a73a0c2f50c4590ce5d55f70a92fc672f7dca6b6adb91ce0fa11b37ad4da793c",
+    "publicSha256": "a73a0c2f50c4590ce5d55f70a92fc672f7dca6b6adb91ce0fa11b37ad4da793c",
+    "sourceChunks": [
+      "IDAT",
+      "IEND",
+      "IHDR"
+    ]
+  },
+  {
+    "path": "stage4/evidence/acceptance-01/full-1-final-view.png",
+    "originalSha256": "962dc4d5ca07ae766a1c922876ae3d12685d67f1eb5d0ef83720b6f2f195ab31",
+    "publicSha256": "962dc4d5ca07ae766a1c922876ae3d12685d67f1eb5d0ef83720b6f2f195ab31",
+    "sourceChunks": [
+      "IDAT",
+      "IEND",
+      "IHDR"
+    ]
+  },
+  {
+    "path": "stage4/evidence/acceptance-01/full-2-final-view.png",
+    "originalSha256": "962dc4d5ca07ae766a1c922876ae3d12685d67f1eb5d0ef83720b6f2f195ab31",
+    "publicSha256": "962dc4d5ca07ae766a1c922876ae3d12685d67f1eb5d0ef83720b6f2f195ab31",
+    "sourceChunks": [
+      "IDAT",
+      "IEND",
+      "IHDR"
+    ]
+  },
+  {
+    "path": "stage4/evidence/acceptance-01/delete-1-A-1-final-view.png",
+    "originalSha256": "dae34eb85d2d2c39471fd6dd8909d4065ec99ca73e310e7a41c81b642cb086bc",
+    "publicSha256": "dae34eb85d2d2c39471fd6dd8909d4065ec99ca73e310e7a41c81b642cb086bc",
+    "sourceChunks": [
+      "IDAT",
+      "IEND",
+      "IHDR"
+    ]
+  },
+  {
+    "path": "stage4/evidence/acceptance-01/delete-1-A-2-final-view.png",
+    "originalSha256": "5fe6e61f0aa9dd58fcaeeac02af17e43d1ed58d5d477ae0aec544e0310127467",
+    "publicSha256": "5fe6e61f0aa9dd58fcaeeac02af17e43d1ed58d5d477ae0aec544e0310127467",
+    "sourceChunks": [
+      "IDAT",
+      "IEND",
+      "IHDR"
+    ]
+  },
+  {
+    "path": "stage4/evidence/acceptance-01/delete-2-C-1-final-view.png",
+    "originalSha256": "962dc4d5ca07ae766a1c922876ae3d12685d67f1eb5d0ef83720b6f2f195ab31",
+    "publicSha256": "962dc4d5ca07ae766a1c922876ae3d12685d67f1eb5d0ef83720b6f2f195ab31",
+    "sourceChunks": [
+      "IDAT",
+      "IEND",
+      "IHDR"
+    ]
+  },
+  {
+    "path": "stage4/evidence/acceptance-01/delete-2-C-2-final-view.png",
+    "originalSha256": "962dc4d5ca07ae766a1c922876ae3d12685d67f1eb5d0ef83720b6f2f195ab31",
+    "publicSha256": "962dc4d5ca07ae766a1c922876ae3d12685d67f1eb5d0ef83720b6f2f195ab31",
+    "sourceChunks": [
+      "IDAT",
+      "IEND",
+      "IHDR"
+    ]
+  },
+  {
+    "path": "stage4/evidence/acceptance-01/delete-3-A-1-final-view.png",
+    "originalSha256": "1374da321267526ff68104496f7d91795e1b9523aa4f904b14bd920e41f2f844",
+    "publicSha256": "1374da321267526ff68104496f7d91795e1b9523aa4f904b14bd920e41f2f844",
+    "sourceChunks": [
+      "IDAT",
+      "IEND",
+      "IHDR"
+    ]
+  },
+  {
+    "path": "stage4/evidence/acceptance-01/delete-3-A-2-final-view.png",
+    "originalSha256": "9edc1126591f8294ec412555ed624e8c77d461ea2d5a18f42197e91e6ff66aed",
+    "publicSha256": "9edc1126591f8294ec412555ed624e8c77d461ea2d5a18f42197e91e6ff66aed",
+    "sourceChunks": [
+      "IDAT",
+      "IEND",
+      "IHDR"
+    ]
+  },
+  {
+    "path": "stage4/evidence/acceptance-01/delete-4-D-1-final-view.png",
+    "originalSha256": "962dc4d5ca07ae766a1c922876ae3d12685d67f1eb5d0ef83720b6f2f195ab31",
+    "publicSha256": "962dc4d5ca07ae766a1c922876ae3d12685d67f1eb5d0ef83720b6f2f195ab31",
+    "sourceChunks": [
+      "IDAT",
+      "IEND",
+      "IHDR"
+    ]
+  },
+  {
+    "path": "stage4/evidence/acceptance-01/delete-4-D-2-final-view.png",
+    "originalSha256": "962dc4d5ca07ae766a1c922876ae3d12685d67f1eb5d0ef83720b6f2f195ab31",
+    "publicSha256": "962dc4d5ca07ae766a1c922876ae3d12685d67f1eb5d0ef83720b6f2f195ab31",
+    "sourceChunks": [
+      "IDAT",
+      "IEND",
+      "IHDR"
+    ]
+  },
+  {
+    "path": "stage4/evidence/acceptance-01/result.json",
+    "originalSha256": "2135c38f27acaaddf38948b0a4651c70153c8fcf5151fb6d9692394f4c16ef0e",
+    "publicSha256": "c8e22db08739417638d12084efc1214795a85f77b6ac070ed858cee4459bd3cd"
+  }
+]

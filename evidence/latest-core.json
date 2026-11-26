@@ -1,0 +1,196 @@
+[
+  {
+    "dsh": "0.2.2-rc.5",
+    "mode": "--open",
+    "acceptanceExit": 0,
+    "viewerDshExit": 0,
+    "viewerPorts": [
+      "ECONNREFUSED",
+      "ECONNREFUSED"
+    ],
+    "viewerRemainingProcessCount": 0,
+    "viewerRootRemoved": true,
+    "runnerDrained": true,
+    "historicalReports": [],
+    "httpProbes": {},
+    "matrices": [],
+    "fingerprints": [],
+    "originalReceiptSha256": "acbbbab06226b498dbb40d0cb2d3f444a239fdb3fc1ebb51c829fb618df1ab87"
+  },
+  {
+    "dsh": "0.2.2-rc.5",
+    "mode": "--verify",
+    "acceptanceExit": 0,
+    "viewerDshExit": 0,
+    "viewerPorts": [
+      "ECONNREFUSED",
+      "ECONNREFUSED"
+    ],
+    "viewerRemainingProcessCount": 0,
+    "viewerRootRemoved": true,
+    "runnerDrained": true,
+    "historicalReports": [
+      "initial",
+      "reduction",
+      "replay"
+    ],
+    "httpProbes": {
+      "anonymous": {
+        "report": 401,
+        "screenshot": 401,
+        "runs": 401,
+        "start": 401
+      },
+      "unknownReport": 404,
+      "unknownScreenshot": 404,
+      "pathRejected": 404,
+      "crossOrigin": 403,
+      "writeMethod": 404,
+      "crossOriginStart": 403,
+      "missingOriginStart": 403,
+      "unknownCase": 404,
+      "extraStartFields": 400,
+      "wrongStartMethod": 404,
+      "startAccepted": 202,
+      "concurrentStart": 409
+    },
+    "matrices": [
+      {
+        "case": "clear",
+        "cliExit": 0,
+        "verdict": "pass",
+        "dshExits": {
+          "0": 8
+        },
+        "rounds": 8,
+        "ports": {
+          "ECONNREFUSED": 16
+        },
+        "allProcessesGone": true,
+        "allRootsRemoved": true,
+        "originalReportSha256": "9dd5261a5e12c582da25c63dbfaeb97efac20f3efb306efefb2c6fbe0d2ca7d5"
+      },
+      {
+        "case": "blocked",
+        "cliExit": 1,
+        "verdict": "combination-failure",
+        "dshExits": {
+          "0": 8
+        },
+        "rounds": 8,
+        "ports": {
+          "ECONNREFUSED": 16
+        },
+        "allProcessesGone": true,
+        "allRootsRemoved": true,
+        "originalReportSha256": "9bc780216aeb2675da3b4d285cd688e30982593b4deb2a9340ac41f8f799623e"
+      }
+    ],
+    "fingerprints": [
+      {
+        "stage": "ui-checks",
+        "checkId": "panel-receives-click",
+        "category": "pointer-events-intercepted",
+        "blocker": "fixture-theme-overlay"
+      }
+    ],
+    "originalReceiptSha256": "9e7c0032c72c31c75a9d04987e536beb411f20cb7328837825197dd54aeb35b2"
+  },
+  {
+    "dsh": "0.2.2-rc.5",
+    "mode": "--verify-startup-failure",
+    "acceptanceExit": 0,
+    "viewerDshExit": 0,
+    "viewerPorts": [
+      "ECONNREFUSED",
+      "ECONNREFUSED"
+    ],
+    "viewerRemainingProcessCount": 0,
+    "viewerRootRemoved": true,
+    "runnerDrained": true,
+    "historicalReports": [
+      "initial",
+      "reduction",
+      "replay"
+    ],
+    "httpProbes": {
+      "anonymous": {
+        "report": 401,
+        "screenshot": 401,
+        "runs": 401,
+        "start": 401
+      },
+      "crossOriginStart": 403,
+      "missingOriginStart": 403,
+      "unknownCase": 404,
+      "extraStartFields": 400,
+      "wrongStartMethod": 404,
+      "startAccepted": 202,
+      "unknownReport": 404,
+      "unknownScreenshot": 404,
+      "pathRejected": 404,
+      "crossOrigin": 403,
+      "writeMethod": 404
+    },
+    "matrices": [
+      {
+        "case": "clear",
+        "cliExit": 2,
+        "verdict": "infrastructure-error",
+        "dshExits": {
+          "1": 1
+        },
+        "rounds": 1,
+        "ports": {
+          "not-started": 2
+        },
+        "allProcessesGone": true,
+        "allRootsRemoved": true,
+        "originalReportSha256": "5aa58d3cd8346cac81a4e5a6397e6c8fba9c70e72098bbc4eddd2cc2049478a9"
+      }
+    ],
+    "fingerprints": [],
+    "originalReceiptSha256": "fab3e5cf68978dae9df34be4340a01e01b736d360e44821bcf9715956a9c56d7"
+  },
+  {
+    "dsh": "0.2.2-rc.5",
+    "mode": "--verify-close-during-run",
+    "acceptanceExit": 0,
+    "viewerDshExit": 0,
+    "viewerPorts": [
+      "ECONNREFUSED",
+      "ECONNREFUSED"
+    ],
+    "viewerRemainingProcessCount": 0,
+    "viewerRootRemoved": true,
+    "runnerDrained": true,
+    "historicalReports": [],
+    "httpProbes": {
+      "anonymous": {
+        "report": 401,
+        "screenshot": 401,
+        "runs": 401,
+        "start": 401
+      }
+    },
+    "matrices": [
+      {
+        "case": "clear",
+        "cliExit": 130,
+        "verdict": "cancelled",
+        "dshExits": {
+          "0": 1
+        },
+        "rounds": 1,
+        "ports": {
+          "ECONNREFUSED": 2
+        },
+        "allProcessesGone": true,
+        "allRootsRemoved": true,
+        "originalReportSha256": "5fd594cda999e8780c6bd2653d409214726878743acc3eba7e95bb562f94eb6e"
+      }
+    ],
+    "fingerprints": [],
+    "originalReceiptSha256": "a5f2a75a5f2473390f25bdc776f5ae0b2fa83995fe2866916c9a8e4709cb5c9c"
+  }
+]

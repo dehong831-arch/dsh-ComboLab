@@ -1,0 +1,157 @@
+{
+  "schema": "dsh-combo-stage4-result/v1",
+  "mode": "replay",
+  "verdict": "reproduced",
+  "stopReason": null,
+  "exitCode": 1,
+  "expectedFingerprint": {
+    "stage": "ui-checks",
+    "checkId": "panel-receives-click",
+    "category": "pointer-events-intercepted",
+    "blocker": "fixture-theme-overlay"
+  },
+  "candidate": [
+    "A",
+    "B"
+  ],
+  "runs": [
+    {
+      "label": "replay",
+      "repeat": 1,
+      "orderedIds": [
+        "A",
+        "B"
+      ],
+      "fingerprint": {
+        "stage": "ui-checks",
+        "checkId": "panel-receives-click",
+        "category": "pointer-events-intercepted",
+        "blocker": "fixture-theme-overlay"
+      },
+      "screenshots": [
+        "replay-1-final-view.png"
+      ],
+      "install": {
+        "actualOrder": [
+          "A",
+          "B"
+        ]
+      },
+      "outcome": {
+        "kind": "reproduced"
+      },
+      "checks": [
+        {
+          "id": "panel-receives-click",
+          "status": "failed"
+        }
+      ],
+      "cleanup": {
+        "status": "passed",
+        "tempRemoved": true,
+        "forced": false,
+        "pids": [
+          {
+            "gone": true
+          },
+          {
+            "gone": true
+          },
+          {
+            "gone": true
+          },
+          {
+            "gone": true
+          },
+          {
+            "gone": true
+          },
+          {
+            "gone": true
+          }
+        ],
+        "remainingOwnedPids": [],
+        "errors": [],
+        "ports": [
+          {
+            "kind": "dsh-http",
+            "result": "ECONNREFUSED"
+          },
+          {
+            "kind": "playwright-control-ws",
+            "result": "ECONNREFUSED"
+          }
+        ]
+      }
+    },
+    {
+      "label": "replay",
+      "repeat": 2,
+      "orderedIds": [
+        "A",
+        "B"
+      ],
+      "fingerprint": {
+        "stage": "ui-checks",
+        "checkId": "panel-receives-click",
+        "category": "pointer-events-intercepted",
+        "blocker": "fixture-theme-overlay"
+      },
+      "screenshots": [
+        "replay-2-final-view.png"
+      ],
+      "install": {
+        "actualOrder": [
+          "A",
+          "B"
+        ]
+      },
+      "outcome": {
+        "kind": "reproduced"
+      },
+      "checks": [
+        {
+          "id": "panel-receives-click",
+          "status": "failed"
+        }
+      ],
+      "cleanup": {
+        "status": "passed",
+        "tempRemoved": true,
+        "forced": false,
+        "pids": [
+          {
+            "gone": true
+          },
+          {
+            "gone": true
+          },
+          {
+            "gone": true
+          },
+          {
+            "gone": true
+          },
+          {
+            "gone": true
+          },
+          {
+            "gone": true
+          }
+        ],
+        "remainingOwnedPids": [],
+        "errors": [],
+        "ports": [
+          {
+            "kind": "dsh-http",
+            "result": "ECONNREFUSED"
+          },
+          {
+            "kind": "playwright-control-ws",
+            "result": "ECONNREFUSED"
+          }
+        ]
+      }
+    }
+  ]
+}

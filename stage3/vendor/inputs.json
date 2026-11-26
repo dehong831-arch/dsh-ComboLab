@@ -1,0 +1,51 @@
+{
+  "schema": "dsh-combo-vendor/v1",
+  "files": [
+    {
+      "name": "dsh-context-ledger",
+      "version": "0.1.1",
+      "file": "dsh-context-ledger-0.1.1.tgz",
+      "source": "github-release",
+      "bytes": 54872,
+      "url": "https://github.com/dehong831-arch/dsh-context-ledger/releases/download/v0.1.1/dsh-context-ledger-0.1.1.tgz",
+      "sha256": "ce71a0718eccb09139cff107a294e355d5fdf7c0bb74d2fc96b53d811a2b0777",
+      "integrity": "sha512-HPhuNjtMqcvT6wz4L+p2GOAkJMDkMVM4anvdrdGGUlXlrbZ5JK5O+2Fjq4IK8sR4KldPaysqCcxs1St8JRQapw=="
+    },
+    {
+      "name": "dsh-fish-home",
+      "version": "0.1.0",
+      "file": "dsh-fish-home-0.1.0.tgz",
+      "source": "installed-web-node-modules",
+      "bytes": 32419,
+      "sha256": "3432cceeb68f9488acd300642b6063841f679fa9997d40c63b782b161b99f630",
+      "integrity": "sha512-C53B9oEUxUkKT2z4bWWybU5Uj3FM2oWBMIcQFDElwk6caNG+iyM08O6nDA7QJVBPVGdRVDs1inBt9FhAPhrL/g=="
+    },
+    {
+      "name": "dsh-fish-memory",
+      "version": "1.6.0",
+      "file": "dsh-fish-memory-1.6.0.tgz",
+      "source": "installed-web-node-modules",
+      "bytes": 846721,
+      "sha256": "b193f37f595b5f7a1e9c761ca8d2cdb237607effd994cbb9dcc287914838097f",
+      "integrity": "sha512-iGHWD8OT4w/p2R8yjzr1vbA/cfdem+7WEo1RnzeLPSZ6ZAgK51vcNxwkkyB1cxtX2dl6WzwidBVW9X08ArHobA=="
+    },
+    {
+      "name": "js-yaml",
+      "version": "4.3.2",
+      "file": "js-yaml-4.3.2.tgz",
+      "source": "installed-dsh-dependency",
+      "bytes": 227538,
+      "sha256": "849ea41e42215f86477e6a0e619106c6d51136ecdd7f7b5fff10e992eccb1169",
+      "integrity": "sha512-UmAjLbLV8UmK5n8ytQef6Z6sIzyrDabGvaKVeIVqLD+o3+YiTZd/aVjulBqDneqeNW7nXhzWohk19ag7WnjabQ=="
+    },
+    {
+      "name": "argparse",
+      "version": "2.0.1",
+      "file": "argparse-2.0.1.tgz",
+      "source": "installed-dsh-dependency",
+      "bytes": 37671,
+      "sha256": "1eeab48f4a303ba31d823955470e55d2dbe30d65066dd653c32dff2c5335daa4",
+      "integrity": "sha512-HqOxpBnL5+HAMWxh/beeeojfzDBL9HoP2nGhiSfMDX87k5GB3wjCJfl9PgbiWsM3b0Z5mJ0+3VDk1e+WHgn2ug=="
+    }
+  ]
+}

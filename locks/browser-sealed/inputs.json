@@ -1,0 +1,63 @@
+{
+  "kind": "browser",
+  "node": "24.20.0",
+  "commands": [
+    {
+      "name": "npm-version",
+      "exitCode": 0,
+      "signal": null
+    },
+    {
+      "name": "playwright-metadata",
+      "exitCode": 0,
+      "signal": null
+    },
+    {
+      "name": "playwright-pack",
+      "exitCode": 0,
+      "signal": null
+    },
+    {
+      "name": "npm-install",
+      "exitCode": 0,
+      "signal": null
+    },
+    {
+      "name": "playwright-version",
+      "exitCode": 0,
+      "signal": null
+    },
+    {
+      "name": "chromium-extract",
+      "exitCode": 0,
+      "signal": null
+    }
+  ],
+  "inputs": [
+    {
+      "name": "playwright",
+      "version": "1.62.1",
+      "file": "artifacts/playwright-1.62.1.tgz",
+      "bytes": 895775,
+      "url": "https://registry.npmjs.org/playwright/-/playwright-1.62.1.tgz",
+      "integrity": "sha512-0M+L3LAD8/nm554LOla9Ayx0j0tmFZ0FBcoQ7F1VuVHpM/XpiC8RcDzBQB8W5+hA8L22THxELzeF+2WcUzvcLg==",
+      "sha256": "1982556a882b246ccb7c16337fab5e4e790292b69f835a2db1011dddc440ed98"
+    }
+  ],
+  "npm": "11.19.0",
+  "lockSha256": "607a2e9c25bddbe0081b158499c4b1eeb68b6a447838a2b1896e29542418cad9",
+  "chromium": {
+    "revision": "1234",
+    "version": "151.0.7922.34",
+    "url": "https://cdn.playwright.dev/builds/cft/151.0.7922.34/win64/chrome-win64.zip",
+    "archive": "artifacts/chrome-win64.zip",
+    "archiveSha256": "045621e45a9dd27002c7fc1d8e10fe9f5f71f4cadbf44ec6f397f56f0179725c",
+    "executableSha256": "409805a16d6416087e6b2f778df1cf8f7bbb267d6b99f6b5bb0a618eace234f2",
+    "download": {
+      "source": "sealed-local-archive",
+      "sha256": "045621e45a9dd27002c7fc1d8e10fe9f5f71f4cadbf44ec6f397f56f0179725c"
+    }
+  },
+  "status": "sealed",
+  "scratchRemoved": true
+}

@@ -1,0 +1,1821 @@
+{
+  "schema": "dsh-combolab-stage3-clean-replay/v1",
+  "date": "2026-11-26",
+  "scope": "same-machine-clean-environment",
+  "thirdPartyReceipt": false,
+  "sourceZipSha256": "cfd25213e2bad47e7abc465b98b10699b048aa8300c2bf07d03ea8411fc293e7",
+  "vendorManifestSha256": "969d1885a448ff92081f881f84099d982a1072a6f1ab8c1f3f77c0867c57bae0",
+  "pilotUiSha256": "c144e8b0a06578ee70a9d4e1c84828c96df992c8846c08f1b781d454a5aa89c3",
+  "earlierAttempts": {
+    "legacyPreflight": {
+      "exitCode": 1,
+      "reason": "legacy-browser-directory-not-present",
+      "hostStarted": false,
+      "rootRemoved": true,
+      "originalLogSha256": "01ff902a1b7385f166976b9f198653dbb4aca05f4f4537bb6943d02106436ea6"
+    },
+    "initialMatrices": [
+      {
+        "case": "ledger-home",
+        "cliExit": 0,
+        "passCount": 8,
+        "failures": [],
+        "originalReportSha256": "1742b2cf5d9f2c919a8996a46dcf356e257fe3458abea698cdd9ca1b37c60ef3",
+        "rootsRemoved": 8,
+        "portsRefused": 16
+      },
+      {
+        "case": "ledger-memory",
+        "cliExit": 2,
+        "passCount": 7,
+        "failures": [
+          {
+            "group": "A",
+            "repeat": 1,
+            "status": "infrastructure-error",
+            "fingerprint": {
+              "stage": "host-inventory",
+              "checkId": "open-plugin-list",
+              "category": "timeout"
+            }
+          }
+        ],
+        "originalReportSha256": "9a9033ae56bc47ad6d52fe0eb3e327bcb2e1300480e224f92c15c1970bb28fed",
+        "rootsRemoved": 8,
+        "portsRefused": 16
+      }
+    ],
+    "inventoryReadyTimeoutMs": {
+      "initial": 6500,
+      "acceptedReplay": 30000
+    }
+  },
+  "vendor": [
+    {
+      "name": "dsh-context-ledger",
+      "version": "0.1.1",
+      "bytes": 54872,
+      "sha256": "ce71a0718eccb09139cff107a294e355d5fdf7c0bb74d2fc96b53d811a2b0777",
+      "integrity": "sha512-HPhuNjtMqcvT6wz4L+p2GOAkJMDkMVM4anvdrdGGUlXlrbZ5JK5O+2Fjq4IK8sR4KldPaysqCcxs1St8JRQapw=="
+    },
+    {
+      "name": "dsh-fish-home",
+      "version": "0.1.0",
+      "bytes": 32419,
+      "sha256": "3432cceeb68f9488acd300642b6063841f679fa9997d40c63b782b161b99f630",
+      "integrity": "sha512-C53B9oEUxUkKT2z4bWWybU5Uj3FM2oWBMIcQFDElwk6caNG+iyM08O6nDA7QJVBPVGdRVDs1inBt9FhAPhrL/g=="
+    },
+    {
+      "name": "dsh-fish-memory",
+      "version": "1.6.0",
+      "bytes": 846721,
+      "sha256": "b193f37f595b5f7a1e9c761ca8d2cdb237607effd994cbb9dcc287914838097f",
+      "integrity": "sha512-iGHWD8OT4w/p2R8yjzr1vbA/cfdem+7WEo1RnzeLPSZ6ZAgK51vcNxwkkyB1cxtX2dl6WzwidBVW9X08ArHobA=="
+    },
+    {
+      "name": "js-yaml",
+      "version": "4.3.2",
+      "bytes": 227538,
+      "sha256": "849ea41e42215f86477e6a0e619106c6d51136ecdd7f7b5fff10e992eccb1169",
+      "integrity": "sha512-UmAjLbLV8UmK5n8ytQef6Z6sIzyrDabGvaKVeIVqLD+o3+YiTZd/aVjulBqDneqeNW7nXhzWohk19ag7WnjabQ=="
+    },
+    {
+      "name": "argparse",
+      "version": "2.0.1",
+      "bytes": 37671,
+      "sha256": "1eeab48f4a303ba31d823955470e55d2dbe30d65066dd653c32dff2c5335daa4",
+      "integrity": "sha512-HqOxpBnL5+HAMWxh/beeeojfzDBL9HoP2nGhiSfMDX87k5GB3wjCJfl9PgbiWsM3b0Z5mJ0+3VDk1e+WHgn2ug=="
+    }
+  ],
+  "environment": {
+    "platform": "win32-x64",
+    "surface": "web",
+    "node": "v24.20.0",
+    "playwright": "1.62.1",
+    "chromium": "151.0.7922.34",
+    "viewport": [
+      1440,
+      900
+    ],
+    "locale": "en-US",
+    "theme": "light",
+    "dsh": "0.2.1-rc.5",
+    "npm": "11.19.0",
+    "pnpm": "12.4.2",
+    "chromiumRevision": "1234",
+    "hostLockSha256": "c184053be24ce65eff7346fab0d3e0793d7add913381875753341d378068bdd3",
+    "browserLockSha256": "607a2e9c25bddbe0081b158499c4b1eeb68b6a447838a2b1896e29542418cad9",
+    "chromiumArchiveSha256": "045621e45a9dd27002c7fc1d8e10fe9f5f71f4cadbf44ec6f397f56f0179725c"
+  },
+  "preflight": {
+    "case": "ledger-home",
+    "verdict": "pass",
+    "cliExit": 0,
+    "originalReportSha256": "f0ec5603bbfa9c499b92f3444daa7ac46864eddb90390a8ed396c4d780413d30",
+    "runs": [
+      {
+        "group": "blank",
+        "repeat": 1,
+        "status": "pass",
+        "fingerprint": null,
+        "actualBundles": [
+          "@deepseek-ai/dsh-base",
+          "@deepseek-ai/dsh-web-app"
+        ],
+        "lockSha256": null,
+        "graph": [],
+        "installations": [],
+        "httpStatus": 200,
+        "checks": [
+          {
+            "id": "dismiss-first-run-dialogs",
+            "status": "pass"
+          },
+          {
+            "id": "open-plugin-list",
+            "status": "pass"
+          },
+          {
+            "id": "absent-dsh-context-ledger",
+            "status": "pass"
+          },
+          {
+            "id": "absent-dsh-fish-home",
+            "status": "pass"
+          },
+          {
+            "id": "absent-dsh-fish-memory",
+            "status": "pass"
+          },
+          {
+            "id": "home-settings-journal",
+            "status": "skipped"
+          },
+          {
+            "id": "browser-uncaught-errors",
+            "status": "pass"
+          }
+        ],
+        "settingsObservation": null,
+        "dshExit": 0,
+        "blockedHostFetches": 0,
+        "cleanup": {
+          "status": "passed",
+          "forced": false,
+          "ownedProcessesRemaining": 0,
+          "rootRemoved": true,
+          "ports": [
+            {
+              "kind": "dsh-http",
+              "result": "ECONNREFUSED"
+            },
+            {
+              "kind": "playwright-control-ws",
+              "result": "ECONNREFUSED"
+            }
+          ]
+        },
+        "privateScreenshotDigests": [
+          {
+            "check": "open-plugin-list",
+            "sha256": "adb2ca3774b59ff5c320a3759211cd3d5acb8edddd79a83afaf70c6dbdcd625f"
+          }
+        ]
+      }
+    ]
+  },
+  "matrices": [
+    {
+      "case": "ledger-home",
+      "verdict": "pass",
+      "cliExit": 0,
+      "originalReportSha256": "139ad3102838946841ae9685321ffce23ddbe7e03abb81ff93d63df0ad23b33c",
+      "runs": [
+        {
+          "group": "blank",
+          "repeat": 1,
+          "status": "pass",
+          "fingerprint": null,
+          "actualBundles": [
+            "@deepseek-ai/dsh-base",
+            "@deepseek-ai/dsh-web-app"
+          ],
+          "lockSha256": null,
+          "graph": [],
+          "installations": [],
+          "httpStatus": 200,
+          "checks": [
+            {
+              "id": "dismiss-first-run-dialogs",
+              "status": "pass"
+            },
+            {
+              "id": "open-plugin-list",
+              "status": "pass"
+            },
+            {
+              "id": "absent-dsh-context-ledger",
+              "status": "pass"
+            },
+            {
+              "id": "absent-dsh-fish-home",
+              "status": "pass"
+            },
+            {
+              "id": "absent-dsh-fish-memory",
+              "status": "pass"
+            },
+            {
+              "id": "home-settings-journal",
+              "status": "skipped"
+            },
+            {
+              "id": "browser-uncaught-errors",
+              "status": "pass"
+            }
+          ],
+          "settingsObservation": null,
+          "dshExit": 0,
+          "blockedHostFetches": 0,
+          "cleanup": {
+            "status": "passed",
+            "forced": false,
+            "ownedProcessesRemaining": 0,
+            "rootRemoved": true,
+            "ports": [
+              {
+                "kind": "dsh-http",
+                "result": "ECONNREFUSED"
+              },
+              {
+                "kind": "playwright-control-ws",
+                "result": "ECONNREFUSED"
+              }
+            ]
+          },
+          "privateScreenshotDigests": [
+            {
+              "check": "open-plugin-list",
+              "sha256": "1e1d64dd6382165a899f702416411526eaddadaf64dfaf79653fe74e0a342117"
+            }
+          ]
+        },
+        {
+          "group": "A",
+          "repeat": 1,
+          "status": "pass",
+          "fingerprint": null,
+          "actualBundles": [
+            "@deepseek-ai/dsh-base",
+            "@deepseek-ai/dsh-web-app",
+            "dsh-context-ledger"
+          ],
+          "lockSha256": "56c52f8d1b3ec9edf496e27adb7310bec812f5d7146e000cd5cff50e6b8569b7",
+          "graph": [
+            {
+              "name": "argparse",
+              "version": "2.0.1",
+              "sha256": "1eeab48f4a303ba31d823955470e55d2dbe30d65066dd653c32dff2c5335daa4",
+              "integrity": "sha512-HqOxpBnL5+HAMWxh/beeeojfzDBL9HoP2nGhiSfMDX87k5GB3wjCJfl9PgbiWsM3b0Z5mJ0+3VDk1e+WHgn2ug==",
+              "dependencies": []
+            },
+            {
+              "name": "dsh-context-ledger",
+              "version": "0.1.1",
+              "sha256": "ce71a0718eccb09139cff107a294e355d5fdf7c0bb74d2fc96b53d811a2b0777",
+              "integrity": "sha512-HPhuNjtMqcvT6wz4L+p2GOAkJMDkMVM4anvdrdGGUlXlrbZ5JK5O+2Fjq4IK8sR4KldPaysqCcxs1St8JRQapw==",
+              "dependencies": [
+                "js-yaml"
+              ]
+            },
+            {
+              "name": "js-yaml",
+              "version": "4.3.2",
+              "sha256": "849ea41e42215f86477e6a0e619106c6d51136ecdd7f7b5fff10e992eccb1169",
+              "integrity": "sha512-UmAjLbLV8UmK5n8ytQef6Z6sIzyrDabGvaKVeIVqLD+o3+YiTZd/aVjulBqDneqeNW7nXhzWohk19ag7WnjabQ==",
+              "dependencies": [
+                "argparse"
+              ]
+            }
+          ],
+          "installations": [
+            {
+              "id": "A",
+              "exitCode": 0,
+              "peerWarning": true
+            }
+          ],
+          "httpStatus": 200,
+          "checks": [
+            {
+              "id": "dismiss-first-run-dialogs",
+              "status": "pass"
+            },
+            {
+              "id": "open-plugin-list",
+              "status": "pass"
+            },
+            {
+              "id": "active-dsh-context-ledger",
+              "status": "pass"
+            },
+            {
+              "id": "absent-dsh-fish-home",
+              "status": "pass"
+            },
+            {
+              "id": "absent-dsh-fish-memory",
+              "status": "pass"
+            },
+            {
+              "id": "home-settings-journal",
+              "status": "skipped"
+            },
+            {
+              "id": "browser-uncaught-errors",
+              "status": "pass"
+            }
+          ],
+          "settingsObservation": null,
+          "dshExit": 0,
+          "blockedHostFetches": 0,
+          "cleanup": {
+            "status": "passed",
+            "forced": false,
+            "ownedProcessesRemaining": 0,
+            "rootRemoved": true,
+            "ports": [
+              {
+                "kind": "dsh-http",
+                "result": "ECONNREFUSED"
+              },
+              {
+                "kind": "playwright-control-ws",
+                "result": "ECONNREFUSED"
+              }
+            ]
+          },
+          "privateScreenshotDigests": [
+            {
+              "check": "open-plugin-list",
+              "sha256": "defa916131f977e1a0c382e4780ce2f12702adc5095ce045a9be4d97287a5716"
+            },
+            {
+              "check": "active-dsh-context-ledger",
+              "sha256": "23c1fc2dc517881a32d4930cc8cfffe878ee3bff8f080d7f3911dda3a82c2a00"
+            }
+          ]
+        },
+        {
+          "group": "B",
+          "repeat": 1,
+          "status": "pass",
+          "fingerprint": null,
+          "actualBundles": [
+            "@deepseek-ai/dsh-base",
+            "@deepseek-ai/dsh-web-app",
+            "dsh-fish-home"
+          ],
+          "lockSha256": "f58283cca91e6e88f85cf8f20bbe1085a3de56399ff0a786825322b1d2d62809",
+          "graph": [
+            {
+              "name": "dsh-fish-home",
+              "version": "0.1.0",
+              "sha256": "3432cceeb68f9488acd300642b6063841f679fa9997d40c63b782b161b99f630",
+              "integrity": "sha512-C53B9oEUxUkKT2z4bWWybU5Uj3FM2oWBMIcQFDElwk6caNG+iyM08O6nDA7QJVBPVGdRVDs1inBt9FhAPhrL/g==",
+              "dependencies": []
+            }
+          ],
+          "installations": [
+            {
+              "id": "B",
+              "exitCode": 0,
+              "peerWarning": true
+            }
+          ],
+          "httpStatus": 200,
+          "checks": [
+            {
+              "id": "dismiss-first-run-dialogs",
+              "status": "pass"
+            },
+            {
+              "id": "open-plugin-list",
+              "status": "pass"
+            },
+            {
+              "id": "absent-dsh-context-ledger",
+              "status": "pass"
+            },
+            {
+              "id": "active-dsh-fish-home",
+              "status": "pass"
+            },
+            {
+              "id": "absent-dsh-fish-memory",
+              "status": "pass"
+            },
+            {
+              "id": "home-settings-journal",
+              "status": "pass"
+            },
+            {
+              "id": "browser-uncaught-errors",
+              "status": "pass"
+            }
+          ],
+          "settingsObservation": {
+            "http": 200,
+            "items": 0,
+            "journalSelected": true
+          },
+          "dshExit": 0,
+          "blockedHostFetches": 0,
+          "cleanup": {
+            "status": "passed",
+            "forced": false,
+            "ownedProcessesRemaining": 0,
+            "rootRemoved": true,
+            "ports": [
+              {
+                "kind": "dsh-http",
+                "result": "ECONNREFUSED"
+              },
+              {
+                "kind": "playwright-control-ws",
+                "result": "ECONNREFUSED"
+              }
+            ]
+          },
+          "privateScreenshotDigests": [
+            {
+              "check": "open-plugin-list",
+              "sha256": "d022371e5b263231bb0da88a2681c205b0606ace9884f22ff12289156297359f"
+            },
+            {
+              "check": "active-dsh-fish-home",
+              "sha256": "f636fa93c251a69c63bb94b5ccace79988a927b77a31b123c04452a9be8c6a38"
+            },
+            {
+              "check": "home-settings-journal",
+              "sha256": "1543525f181b635730c9768e7b9f10ebc11f616020c41b711e2c307024979ef4"
+            }
+          ]
+        },
+        {
+          "group": "A+B",
+          "repeat": 1,
+          "status": "pass",
+          "fingerprint": null,
+          "actualBundles": [
+            "@deepseek-ai/dsh-base",
+            "@deepseek-ai/dsh-web-app",
+            "dsh-context-ledger",
+            "dsh-fish-home"
+          ],
+          "lockSha256": "47b08edbcf123811f03f4cb3a2e5d803eb5499dcc7b6fd9adfd614da510bdd88",
+          "graph": [
+            {
+              "name": "argparse",
+              "version": "2.0.1",
+              "sha256": "1eeab48f4a303ba31d823955470e55d2dbe30d65066dd653c32dff2c5335daa4",
+              "integrity": "sha512-HqOxpBnL5+HAMWxh/beeeojfzDBL9HoP2nGhiSfMDX87k5GB3wjCJfl9PgbiWsM3b0Z5mJ0+3VDk1e+WHgn2ug==",
+              "dependencies": []
+            },
+            {
+              "name": "dsh-context-ledger",
+              "version": "0.1.1",
+              "sha256": "ce71a0718eccb09139cff107a294e355d5fdf7c0bb74d2fc96b53d811a2b0777",
+              "integrity": "sha512-HPhuNjtMqcvT6wz4L+p2GOAkJMDkMVM4anvdrdGGUlXlrbZ5JK5O+2Fjq4IK8sR4KldPaysqCcxs1St8JRQapw==",
+              "dependencies": [
+                "js-yaml"
+              ]
+            },
+            {
+              "name": "dsh-fish-home",
+              "version": "0.1.0",
+              "sha256": "3432cceeb68f9488acd300642b6063841f679fa9997d40c63b782b161b99f630",
+              "integrity": "sha512-C53B9oEUxUkKT2z4bWWybU5Uj3FM2oWBMIcQFDElwk6caNG+iyM08O6nDA7QJVBPVGdRVDs1inBt9FhAPhrL/g==",
+              "dependencies": []
+            },
+            {
+              "name": "js-yaml",
+              "version": "4.3.2",
+              "sha256": "849ea41e42215f86477e6a0e619106c6d51136ecdd7f7b5fff10e992eccb1169",
+              "integrity": "sha512-UmAjLbLV8UmK5n8ytQef6Z6sIzyrDabGvaKVeIVqLD+o3+YiTZd/aVjulBqDneqeNW7nXhzWohk19ag7WnjabQ==",
+              "dependencies": [
+                "argparse"
+              ]
+            }
+          ],
+          "installations": [
+            {
+              "id": "A",
+              "exitCode": 0,
+              "peerWarning": true
+            },
+            {
+              "id": "B",
+              "exitCode": 0,
+              "peerWarning": true
+            }
+          ],
+          "httpStatus": 200,
+          "checks": [
+            {
+              "id": "dismiss-first-run-dialogs",
+              "status": "pass"
+            },
+            {
+              "id": "open-plugin-list",
+              "status": "pass"
+            },
+            {
+              "id": "active-dsh-context-ledger",
+              "status": "pass"
+            },
+            {
+              "id": "active-dsh-fish-home",
+              "status": "pass"
+            },
+            {
+              "id": "absent-dsh-fish-memory",
+              "status": "pass"
+            },
+            {
+              "id": "home-settings-journal",
+              "status": "pass"
+            },
+            {
+              "id": "browser-uncaught-errors",
+              "status": "pass"
+            }
+          ],
+          "settingsObservation": {
+            "http": 200,
+            "items": 0,
+            "journalSelected": true
+          },
+          "dshExit": 0,
+          "blockedHostFetches": 0,
+          "cleanup": {
+            "status": "passed",
+            "forced": false,
+            "ownedProcessesRemaining": 0,
+            "rootRemoved": true,
+            "ports": [
+              {
+                "kind": "dsh-http",
+                "result": "ECONNREFUSED"
+              },
+              {
+                "kind": "playwright-control-ws",
+                "result": "ECONNREFUSED"
+              }
+            ]
+          },
+          "privateScreenshotDigests": [
+            {
+              "check": "open-plugin-list",
+              "sha256": "36e9f54cc3cc21648826ba0e736926a4d574f54744189ffd25ea0d6bbfc35676"
+            },
+            {
+              "check": "active-dsh-context-ledger",
+              "sha256": "a4c29f22b1c6c7ad1f380f8c26f513655a521d7f990f668d8101d75360385e19"
+            },
+            {
+              "check": "active-dsh-fish-home",
+              "sha256": "4f8ee7fea2f941c3e36cc1a04f94895851e4ee4fe3b8544c07438af7c7fe8671"
+            },
+            {
+              "check": "home-settings-journal",
+              "sha256": "7e08bfbcfa4c175c0c3398e1a0112918644bd0472092d58762cca9f01408903d"
+            }
+          ]
+        },
+        {
+          "group": "blank",
+          "repeat": 2,
+          "status": "pass",
+          "fingerprint": null,
+          "actualBundles": [
+            "@deepseek-ai/dsh-base",
+            "@deepseek-ai/dsh-web-app"
+          ],
+          "lockSha256": null,
+          "graph": [],
+          "installations": [],
+          "httpStatus": 200,
+          "checks": [
+            {
+              "id": "dismiss-first-run-dialogs",
+              "status": "pass"
+            },
+            {
+              "id": "open-plugin-list",
+              "status": "pass"
+            },
+            {
+              "id": "absent-dsh-context-ledger",
+              "status": "pass"
+            },
+            {
+              "id": "absent-dsh-fish-home",
+              "status": "pass"
+            },
+            {
+              "id": "absent-dsh-fish-memory",
+              "status": "pass"
+            },
+            {
+              "id": "home-settings-journal",
+              "status": "skipped"
+            },
+            {
+              "id": "browser-uncaught-errors",
+              "status": "pass"
+            }
+          ],
+          "settingsObservation": null,
+          "dshExit": 0,
+          "blockedHostFetches": 0,
+          "cleanup": {
+            "status": "passed",
+            "forced": false,
+            "ownedProcessesRemaining": 0,
+            "rootRemoved": true,
+            "ports": [
+              {
+                "kind": "dsh-http",
+                "result": "ECONNREFUSED"
+              },
+              {
+                "kind": "playwright-control-ws",
+                "result": "ECONNREFUSED"
+              }
+            ]
+          },
+          "privateScreenshotDigests": [
+            {
+              "check": "open-plugin-list",
+              "sha256": "e34eff4ad1aef3ad2c6f8fd14d493ba26c880a7d990931de00fa7af249a1b1cd"
+            }
+          ]
+        },
+        {
+          "group": "A",
+          "repeat": 2,
+          "status": "pass",
+          "fingerprint": null,
+          "actualBundles": [
+            "@deepseek-ai/dsh-base",
+            "@deepseek-ai/dsh-web-app",
+            "dsh-context-ledger"
+          ],
+          "lockSha256": "22bb5e8e9e6adc622a14fe2a8a7320db0b09a144af0946d3c3363c0cf8b5cdf3",
+          "graph": [
+            {
+              "name": "argparse",
+              "version": "2.0.1",
+              "sha256": "1eeab48f4a303ba31d823955470e55d2dbe30d65066dd653c32dff2c5335daa4",
+              "integrity": "sha512-HqOxpBnL5+HAMWxh/beeeojfzDBL9HoP2nGhiSfMDX87k5GB3wjCJfl9PgbiWsM3b0Z5mJ0+3VDk1e+WHgn2ug==",
+              "dependencies": []
+            },
+            {
+              "name": "dsh-context-ledger",
+              "version": "0.1.1",
+              "sha256": "ce71a0718eccb09139cff107a294e355d5fdf7c0bb74d2fc96b53d811a2b0777",
+              "integrity": "sha512-HPhuNjtMqcvT6wz4L+p2GOAkJMDkMVM4anvdrdGGUlXlrbZ5JK5O+2Fjq4IK8sR4KldPaysqCcxs1St8JRQapw==",
+              "dependencies": [
+                "js-yaml"
+              ]
+            },
+            {
+              "name": "js-yaml",
+              "version": "4.3.2",
+              "sha256": "849ea41e42215f86477e6a0e619106c6d51136ecdd7f7b5fff10e992eccb1169",
+              "integrity": "sha512-UmAjLbLV8UmK5n8ytQef6Z6sIzyrDabGvaKVeIVqLD+o3+YiTZd/aVjulBqDneqeNW7nXhzWohk19ag7WnjabQ==",
+              "dependencies": [
+                "argparse"
+              ]
+            }
+          ],
+          "installations": [
+            {
+              "id": "A",
+              "exitCode": 0,
+              "peerWarning": true
+            }
+          ],
+          "httpStatus": 200,
+          "checks": [
+            {
+              "id": "dismiss-first-run-dialogs",
+              "status": "pass"
+            },
+            {
+              "id": "open-plugin-list",
+              "status": "pass"
+            },
+            {
+              "id": "active-dsh-context-ledger",
+              "status": "pass"
+            },
+            {
+              "id": "absent-dsh-fish-home",
+              "status": "pass"
+            },
+            {
+              "id": "absent-dsh-fish-memory",
+              "status": "pass"
+            },
+            {
+              "id": "home-settings-journal",
+              "status": "skipped"
+            },
+            {
+              "id": "browser-uncaught-errors",
+              "status": "pass"
+            }
+          ],
+          "settingsObservation": null,
+          "dshExit": 0,
+          "blockedHostFetches": 0,
+          "cleanup": {
+            "status": "passed",
+            "forced": false,
+            "ownedProcessesRemaining": 0,
+            "rootRemoved": true,
+            "ports": [
+              {
+                "kind": "dsh-http",
+                "result": "ECONNREFUSED"
+              },
+              {
+                "kind": "playwright-control-ws",
+                "result": "ECONNREFUSED"
+              }
+            ]
+          },
+          "privateScreenshotDigests": [
+            {
+              "check": "open-plugin-list",
+              "sha256": "3c729fced0b641d45bfbfb6928081f62d3ef1788d87340889c0c7a3e82d342a7"
+            },
+            {
+              "check": "active-dsh-context-ledger",
+              "sha256": "32c1e57685f2ae6ad1ff31bc25c6daf832010b86340ea7149cdc17a045464f94"
+            }
+          ]
+        },
+        {
+          "group": "B",
+          "repeat": 2,
+          "status": "pass",
+          "fingerprint": null,
+          "actualBundles": [
+            "@deepseek-ai/dsh-base",
+            "@deepseek-ai/dsh-web-app",
+            "dsh-fish-home"
+          ],
+          "lockSha256": "7b072b83c133178e9e14984029672828a64947e306ddf22708811123e177d279",
+          "graph": [
+            {
+              "name": "dsh-fish-home",
+              "version": "0.1.0",
+              "sha256": "3432cceeb68f9488acd300642b6063841f679fa9997d40c63b782b161b99f630",
+              "integrity": "sha512-C53B9oEUxUkKT2z4bWWybU5Uj3FM2oWBMIcQFDElwk6caNG+iyM08O6nDA7QJVBPVGdRVDs1inBt9FhAPhrL/g==",
+              "dependencies": []
+            }
+          ],
+          "installations": [
+            {
+              "id": "B",
+              "exitCode": 0,
+              "peerWarning": true
+            }
+          ],
+          "httpStatus": 200,
+          "checks": [
+            {
+              "id": "dismiss-first-run-dialogs",
+              "status": "pass"
+            },
+            {
+              "id": "open-plugin-list",
+              "status": "pass"
+            },
+            {
+              "id": "absent-dsh-context-ledger",
+              "status": "pass"
+            },
+            {
+              "id": "active-dsh-fish-home",
+              "status": "pass"
+            },
+            {
+              "id": "absent-dsh-fish-memory",
+              "status": "pass"
+            },
+            {
+              "id": "home-settings-journal",
+              "status": "pass"
+            },
+            {
+              "id": "browser-uncaught-errors",
+              "status": "pass"
+            }
+          ],
+          "settingsObservation": {
+            "http": 200,
+            "items": 0,
+            "journalSelected": true
+          },
+          "dshExit": 0,
+          "blockedHostFetches": 0,
+          "cleanup": {
+            "status": "passed",
+            "forced": false,
+            "ownedProcessesRemaining": 0,
+            "rootRemoved": true,
+            "ports": [
+              {
+                "kind": "dsh-http",
+                "result": "ECONNREFUSED"
+              },
+              {
+                "kind": "playwright-control-ws",
+                "result": "ECONNREFUSED"
+              }
+            ]
+          },
+          "privateScreenshotDigests": [
+            {
+              "check": "open-plugin-list",
+              "sha256": "7612571b108c47d8ea14dd476bd32b71fbefe3d5e747f6fd969bc468e14a0220"
+            },
+            {
+              "check": "active-dsh-fish-home",
+              "sha256": "f457e4197a1f51f1ae736fcd793c04b27099b912ef6c93ede58eb3f25f14f1a1"
+            },
+            {
+              "check": "home-settings-journal",
+              "sha256": "7e08bfbcfa4c175c0c3398e1a0112918644bd0472092d58762cca9f01408903d"
+            }
+          ]
+        },
+        {
+          "group": "A+B",
+          "repeat": 2,
+          "status": "pass",
+          "fingerprint": null,
+          "actualBundles": [
+            "@deepseek-ai/dsh-base",
+            "@deepseek-ai/dsh-web-app",
+            "dsh-context-ledger",
+            "dsh-fish-home"
+          ],
+          "lockSha256": "0a4ac67f30f1db0885a0af841ffa89bf33abc614457ac7d8f55c1c835ef66f5b",
+          "graph": [
+            {
+              "name": "argparse",
+              "version": "2.0.1",
+              "sha256": "1eeab48f4a303ba31d823955470e55d2dbe30d65066dd653c32dff2c5335daa4",
+              "integrity": "sha512-HqOxpBnL5+HAMWxh/beeeojfzDBL9HoP2nGhiSfMDX87k5GB3wjCJfl9PgbiWsM3b0Z5mJ0+3VDk1e+WHgn2ug==",
+              "dependencies": []
+            },
+            {
+              "name": "dsh-context-ledger",
+              "version": "0.1.1",
+              "sha256": "ce71a0718eccb09139cff107a294e355d5fdf7c0bb74d2fc96b53d811a2b0777",
+              "integrity": "sha512-HPhuNjtMqcvT6wz4L+p2GOAkJMDkMVM4anvdrdGGUlXlrbZ5JK5O+2Fjq4IK8sR4KldPaysqCcxs1St8JRQapw==",
+              "dependencies": [
+                "js-yaml"
+              ]
+            },
+            {
+              "name": "dsh-fish-home",
+              "version": "0.1.0",
+              "sha256": "3432cceeb68f9488acd300642b6063841f679fa9997d40c63b782b161b99f630",
+              "integrity": "sha512-C53B9oEUxUkKT2z4bWWybU5Uj3FM2oWBMIcQFDElwk6caNG+iyM08O6nDA7QJVBPVGdRVDs1inBt9FhAPhrL/g==",
+              "dependencies": []
+            },
+            {
+              "name": "js-yaml",
+              "version": "4.3.2",
+              "sha256": "849ea41e42215f86477e6a0e619106c6d51136ecdd7f7b5fff10e992eccb1169",
+              "integrity": "sha512-UmAjLbLV8UmK5n8ytQef6Z6sIzyrDabGvaKVeIVqLD+o3+YiTZd/aVjulBqDneqeNW7nXhzWohk19ag7WnjabQ==",
+              "dependencies": [
+                "argparse"
+              ]
+            }
+          ],
+          "installations": [
+            {
+              "id": "A",
+              "exitCode": 0,
+              "peerWarning": true
+            },
+            {
+              "id": "B",
+              "exitCode": 0,
+              "peerWarning": true
+            }
+          ],
+          "httpStatus": 200,
+          "checks": [
+            {
+              "id": "dismiss-first-run-dialogs",
+              "status": "pass"
+            },
+            {
+              "id": "open-plugin-list",
+              "status": "pass"
+            },
+            {
+              "id": "active-dsh-context-ledger",
+              "status": "pass"
+            },
+            {
+              "id": "active-dsh-fish-home",
+              "status": "pass"
+            },
+            {
+              "id": "absent-dsh-fish-memory",
+              "status": "pass"
+            },
+            {
+              "id": "home-settings-journal",
+              "status": "pass"
+            },
+            {
+              "id": "browser-uncaught-errors",
+              "status": "pass"
+            }
+          ],
+          "settingsObservation": {
+            "http": 200,
+            "items": 0,
+            "journalSelected": true
+          },
+          "dshExit": 0,
+          "blockedHostFetches": 0,
+          "cleanup": {
+            "status": "passed",
+            "forced": false,
+            "ownedProcessesRemaining": 0,
+            "rootRemoved": true,
+            "ports": [
+              {
+                "kind": "dsh-http",
+                "result": "ECONNREFUSED"
+              },
+              {
+                "kind": "playwright-control-ws",
+                "result": "ECONNREFUSED"
+              }
+            ]
+          },
+          "privateScreenshotDigests": [
+            {
+              "check": "open-plugin-list",
+              "sha256": "20f89db1a70c65ad9cd3c8452d472de154bdac9cdb7790632d2a3d7f6bc07fb3"
+            },
+            {
+              "check": "active-dsh-context-ledger",
+              "sha256": "00ee94785fe7f4327c7b23de3aa9afaad675a65710c52aa150c7fa799f66dc6d"
+            },
+            {
+              "check": "active-dsh-fish-home",
+              "sha256": "95fa8dab60af35b150e9afad3ca63721648a8c52e5f0d6335ff771baef279cbe"
+            },
+            {
+              "check": "home-settings-journal",
+              "sha256": "2e33831497fc083e6c2fcb90d25eebdefb1c8f458ed8c3f02ae0ea5a69269ac9"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case": "ledger-memory",
+      "verdict": "pass",
+      "cliExit": 0,
+      "originalReportSha256": "d81efcb0216c031a0cec97e294cabc1f760d604e01c00fffb9f1844fdf561e09",
+      "runs": [
+        {
+          "group": "blank",
+          "repeat": 1,
+          "status": "pass",
+          "fingerprint": null,
+          "actualBundles": [
+            "@deepseek-ai/dsh-base",
+            "@deepseek-ai/dsh-web-app"
+          ],
+          "lockSha256": null,
+          "graph": [],
+          "installations": [],
+          "httpStatus": 200,
+          "checks": [
+            {
+              "id": "dismiss-first-run-dialogs",
+              "status": "pass"
+            },
+            {
+              "id": "open-plugin-list",
+              "status": "pass"
+            },
+            {
+              "id": "absent-dsh-context-ledger",
+              "status": "pass"
+            },
+            {
+              "id": "absent-dsh-fish-home",
+              "status": "pass"
+            },
+            {
+              "id": "absent-dsh-fish-memory",
+              "status": "pass"
+            },
+            {
+              "id": "memory-settings-parameters",
+              "status": "skipped"
+            },
+            {
+              "id": "browser-uncaught-errors",
+              "status": "pass"
+            }
+          ],
+          "settingsObservation": null,
+          "dshExit": 0,
+          "blockedHostFetches": 0,
+          "cleanup": {
+            "status": "passed",
+            "forced": false,
+            "ownedProcessesRemaining": 0,
+            "rootRemoved": true,
+            "ports": [
+              {
+                "kind": "dsh-http",
+                "result": "ECONNREFUSED"
+              },
+              {
+                "kind": "playwright-control-ws",
+                "result": "ECONNREFUSED"
+              }
+            ]
+          },
+          "privateScreenshotDigests": [
+            {
+              "check": "open-plugin-list",
+              "sha256": "eeecede3bff9fbf2508dc63be9fd3a317abf2796fefec62a812b1a45d601029f"
+            }
+          ]
+        },
+        {
+          "group": "A",
+          "repeat": 1,
+          "status": "pass",
+          "fingerprint": null,
+          "actualBundles": [
+            "@deepseek-ai/dsh-base",
+            "@deepseek-ai/dsh-web-app",
+            "dsh-context-ledger"
+          ],
+          "lockSha256": "0a104310935c07faebcf719a68d4e697dcadaeb1772567357bc7aeb85ef4009d",
+          "graph": [
+            {
+              "name": "argparse",
+              "version": "2.0.1",
+              "sha256": "1eeab48f4a303ba31d823955470e55d2dbe30d65066dd653c32dff2c5335daa4",
+              "integrity": "sha512-HqOxpBnL5+HAMWxh/beeeojfzDBL9HoP2nGhiSfMDX87k5GB3wjCJfl9PgbiWsM3b0Z5mJ0+3VDk1e+WHgn2ug==",
+              "dependencies": []
+            },
+            {
+              "name": "dsh-context-ledger",
+              "version": "0.1.1",
+              "sha256": "ce71a0718eccb09139cff107a294e355d5fdf7c0bb74d2fc96b53d811a2b0777",
+              "integrity": "sha512-HPhuNjtMqcvT6wz4L+p2GOAkJMDkMVM4anvdrdGGUlXlrbZ5JK5O+2Fjq4IK8sR4KldPaysqCcxs1St8JRQapw==",
+              "dependencies": [
+                "js-yaml"
+              ]
+            },
+            {
+              "name": "js-yaml",
+              "version": "4.3.2",
+              "sha256": "849ea41e42215f86477e6a0e619106c6d51136ecdd7f7b5fff10e992eccb1169",
+              "integrity": "sha512-UmAjLbLV8UmK5n8ytQef6Z6sIzyrDabGvaKVeIVqLD+o3+YiTZd/aVjulBqDneqeNW7nXhzWohk19ag7WnjabQ==",
+              "dependencies": [
+                "argparse"
+              ]
+            }
+          ],
+          "installations": [
+            {
+              "id": "A",
+              "exitCode": 0,
+              "peerWarning": true
+            }
+          ],
+          "httpStatus": 200,
+          "checks": [
+            {
+              "id": "dismiss-first-run-dialogs",
+              "status": "pass"
+            },
+            {
+              "id": "open-plugin-list",
+              "status": "pass"
+            },
+            {
+              "id": "active-dsh-context-ledger",
+              "status": "pass"
+            },
+            {
+              "id": "absent-dsh-fish-home",
+              "status": "pass"
+            },
+            {
+              "id": "absent-dsh-fish-memory",
+              "status": "pass"
+            },
+            {
+              "id": "memory-settings-parameters",
+              "status": "skipped"
+            },
+            {
+              "id": "browser-uncaught-errors",
+              "status": "pass"
+            }
+          ],
+          "settingsObservation": null,
+          "dshExit": 0,
+          "blockedHostFetches": 0,
+          "cleanup": {
+            "status": "passed",
+            "forced": false,
+            "ownedProcessesRemaining": 0,
+            "rootRemoved": true,
+            "ports": [
+              {
+                "kind": "dsh-http",
+                "result": "ECONNREFUSED"
+              },
+              {
+                "kind": "playwright-control-ws",
+                "result": "ECONNREFUSED"
+              }
+            ]
+          },
+          "privateScreenshotDigests": [
+            {
+              "check": "open-plugin-list",
+              "sha256": "524a83881a10dce480153e26d96d13800a392ac7567e41d7f6cb6d0dc7dea949"
+            },
+            {
+              "check": "active-dsh-context-ledger",
+              "sha256": "d87930494239750f22870d817795fc8775d82aa599f31b995ccfaedf880c46f6"
+            }
+          ]
+        },
+        {
+          "group": "B",
+          "repeat": 1,
+          "status": "pass",
+          "fingerprint": null,
+          "actualBundles": [
+            "@deepseek-ai/dsh-base",
+            "@deepseek-ai/dsh-web-app",
+            "dsh-fish-memory"
+          ],
+          "lockSha256": "f035e47865e54234c00d633a64a3c1c8a0bd952caac6e98eb2ed0ecec8716795",
+          "graph": [
+            {
+              "name": "dsh-fish-memory",
+              "version": "1.6.0",
+              "sha256": "b193f37f595b5f7a1e9c761ca8d2cdb237607effd994cbb9dcc287914838097f",
+              "integrity": "sha512-iGHWD8OT4w/p2R8yjzr1vbA/cfdem+7WEo1RnzeLPSZ6ZAgK51vcNxwkkyB1cxtX2dl6WzwidBVW9X08ArHobA==",
+              "dependencies": []
+            }
+          ],
+          "installations": [
+            {
+              "id": "B",
+              "exitCode": 0,
+              "peerWarning": false
+            }
+          ],
+          "httpStatus": 200,
+          "checks": [
+            {
+              "id": "dismiss-first-run-dialogs",
+              "status": "pass"
+            },
+            {
+              "id": "open-plugin-list",
+              "status": "pass"
+            },
+            {
+              "id": "absent-dsh-context-ledger",
+              "status": "pass"
+            },
+            {
+              "id": "absent-dsh-fish-home",
+              "status": "pass"
+            },
+            {
+              "id": "active-dsh-fish-memory",
+              "status": "pass"
+            },
+            {
+              "id": "memory-settings-parameters",
+              "status": "pass"
+            },
+            {
+              "id": "browser-uncaught-errors",
+              "status": "pass"
+            }
+          ],
+          "settingsObservation": {
+            "http": 200,
+            "sessions": 1,
+            "savedMemories": 0,
+            "parametersExpanded": true,
+            "displayedVersion": "1.6.0"
+          },
+          "dshExit": 0,
+          "blockedHostFetches": 3,
+          "cleanup": {
+            "status": "passed",
+            "forced": false,
+            "ownedProcessesRemaining": 0,
+            "rootRemoved": true,
+            "ports": [
+              {
+                "kind": "dsh-http",
+                "result": "ECONNREFUSED"
+              },
+              {
+                "kind": "playwright-control-ws",
+                "result": "ECONNREFUSED"
+              }
+            ]
+          },
+          "privateScreenshotDigests": [
+            {
+              "check": "open-plugin-list",
+              "sha256": "bfd3646efadcd35aa3f676c43ce305e15ad31b9bbb9230d5e9c63f7efc3cb179"
+            },
+            {
+              "check": "active-dsh-fish-memory",
+              "sha256": "6f80415e8a7ebe6ca3052ca0d33adbc5bb1fb0a638c74f8b87b2c1f6290493e4"
+            },
+            {
+              "check": "memory-settings-parameters",
+              "sha256": "0b1c65d316e2ecdc0937d83b006274947f2fa5744261580b732f807b41a1e98c"
+            }
+          ]
+        },
+        {
+          "group": "A+B",
+          "repeat": 1,
+          "status": "pass",
+          "fingerprint": null,
+          "actualBundles": [
+            "@deepseek-ai/dsh-base",
+            "@deepseek-ai/dsh-web-app",
+            "dsh-context-ledger",
+            "dsh-fish-memory"
+          ],
+          "lockSha256": "5572199811b7ed874664bbbd86b928095a90a6f11968de19c815536f3b601fc6",
+          "graph": [
+            {
+              "name": "argparse",
+              "version": "2.0.1",
+              "sha256": "1eeab48f4a303ba31d823955470e55d2dbe30d65066dd653c32dff2c5335daa4",
+              "integrity": "sha512-HqOxpBnL5+HAMWxh/beeeojfzDBL9HoP2nGhiSfMDX87k5GB3wjCJfl9PgbiWsM3b0Z5mJ0+3VDk1e+WHgn2ug==",
+              "dependencies": []
+            },
+            {
+              "name": "dsh-context-ledger",
+              "version": "0.1.1",
+              "sha256": "ce71a0718eccb09139cff107a294e355d5fdf7c0bb74d2fc96b53d811a2b0777",
+              "integrity": "sha512-HPhuNjtMqcvT6wz4L+p2GOAkJMDkMVM4anvdrdGGUlXlrbZ5JK5O+2Fjq4IK8sR4KldPaysqCcxs1St8JRQapw==",
+              "dependencies": [
+                "js-yaml"
+              ]
+            },
+            {
+              "name": "dsh-fish-memory",
+              "version": "1.6.0",
+              "sha256": "b193f37f595b5f7a1e9c761ca8d2cdb237607effd994cbb9dcc287914838097f",
+              "integrity": "sha512-iGHWD8OT4w/p2R8yjzr1vbA/cfdem+7WEo1RnzeLPSZ6ZAgK51vcNxwkkyB1cxtX2dl6WzwidBVW9X08ArHobA==",
+              "dependencies": []
+            },
+            {
+              "name": "js-yaml",
+              "version": "4.3.2",
+              "sha256": "849ea41e42215f86477e6a0e619106c6d51136ecdd7f7b5fff10e992eccb1169",
+              "integrity": "sha512-UmAjLbLV8UmK5n8ytQef6Z6sIzyrDabGvaKVeIVqLD+o3+YiTZd/aVjulBqDneqeNW7nXhzWohk19ag7WnjabQ==",
+              "dependencies": [
+                "argparse"
+              ]
+            }
+          ],
+          "installations": [
+            {
+              "id": "A",
+              "exitCode": 0,
+              "peerWarning": true
+            },
+            {
+              "id": "B",
+              "exitCode": 0,
+              "peerWarning": true
+            }
+          ],
+          "httpStatus": 200,
+          "checks": [
+            {
+              "id": "dismiss-first-run-dialogs",
+              "status": "pass"
+            },
+            {
+              "id": "open-plugin-list",
+              "status": "pass"
+            },
+            {
+              "id": "active-dsh-context-ledger",
+              "status": "pass"
+            },
+            {
+              "id": "absent-dsh-fish-home",
+              "status": "pass"
+            },
+            {
+              "id": "active-dsh-fish-memory",
+              "status": "pass"
+            },
+            {
+              "id": "memory-settings-parameters",
+              "status": "pass"
+            },
+            {
+              "id": "browser-uncaught-errors",
+              "status": "pass"
+            }
+          ],
+          "settingsObservation": {
+            "http": 200,
+            "sessions": 1,
+            "savedMemories": 0,
+            "parametersExpanded": true,
+            "displayedVersion": "1.6.0"
+          },
+          "dshExit": 0,
+          "blockedHostFetches": 3,
+          "cleanup": {
+            "status": "passed",
+            "forced": false,
+            "ownedProcessesRemaining": 0,
+            "rootRemoved": true,
+            "ports": [
+              {
+                "kind": "dsh-http",
+                "result": "ECONNREFUSED"
+              },
+              {
+                "kind": "playwright-control-ws",
+                "result": "ECONNREFUSED"
+              }
+            ]
+          },
+          "privateScreenshotDigests": [
+            {
+              "check": "open-plugin-list",
+              "sha256": "f8cb08d94a9cb47fda7a18d05a3896b67190bfb02b545fd9c32993d60537f402"
+            },
+            {
+              "check": "active-dsh-context-ledger",
+              "sha256": "5fdcc627594a9c88dcfb9604acb556616e36c4da51cdc86aa47cf34397a1090f"
+            },
+            {
+              "check": "active-dsh-fish-memory",
+              "sha256": "9dbc9736d7ad8ab0dae7de07ab204265507e87405083e22c90da58bcd226049c"
+            },
+            {
+              "check": "memory-settings-parameters",
+              "sha256": "0b1c65d316e2ecdc0937d83b006274947f2fa5744261580b732f807b41a1e98c"
+            }
+          ]
+        },
+        {
+          "group": "blank",
+          "repeat": 2,
+          "status": "pass",
+          "fingerprint": null,
+          "actualBundles": [
+            "@deepseek-ai/dsh-base",
+            "@deepseek-ai/dsh-web-app"
+          ],
+          "lockSha256": null,
+          "graph": [],
+          "installations": [],
+          "httpStatus": 200,
+          "checks": [
+            {
+              "id": "dismiss-first-run-dialogs",
+              "status": "pass"
+            },
+            {
+              "id": "open-plugin-list",
+              "status": "pass"
+            },
+            {
+              "id": "absent-dsh-context-ledger",
+              "status": "pass"
+            },
+            {
+              "id": "absent-dsh-fish-home",
+              "status": "pass"
+            },
+            {
+              "id": "absent-dsh-fish-memory",
+              "status": "pass"
+            },
+            {
+              "id": "memory-settings-parameters",
+              "status": "skipped"
+            },
+            {
+              "id": "browser-uncaught-errors",
+              "status": "pass"
+            }
+          ],
+          "settingsObservation": null,
+          "dshExit": 0,
+          "blockedHostFetches": 0,
+          "cleanup": {
+            "status": "passed",
+            "forced": false,
+            "ownedProcessesRemaining": 0,
+            "rootRemoved": true,
+            "ports": [
+              {
+                "kind": "dsh-http",
+                "result": "ECONNREFUSED"
+              },
+              {
+                "kind": "playwright-control-ws",
+                "result": "ECONNREFUSED"
+              }
+            ]
+          },
+          "privateScreenshotDigests": [
+            {
+              "check": "open-plugin-list",
+              "sha256": "84131f1be559b319b82b75ca009afc40d3186e736d58787c4884865db570ac1a"
+            }
+          ]
+        },
+        {
+          "group": "A",
+          "repeat": 2,
+          "status": "pass",
+          "fingerprint": null,
+          "actualBundles": [
+            "@deepseek-ai/dsh-base",
+            "@deepseek-ai/dsh-web-app",
+            "dsh-context-ledger"
+          ],
+          "lockSha256": "783e89534009b9cec09dda0edd614cb3b3dec4c2b11e366c37b3b0a3c9a1bd52",
+          "graph": [
+            {
+              "name": "argparse",
+              "version": "2.0.1",
+              "sha256": "1eeab48f4a303ba31d823955470e55d2dbe30d65066dd653c32dff2c5335daa4",
+              "integrity": "sha512-HqOxpBnL5+HAMWxh/beeeojfzDBL9HoP2nGhiSfMDX87k5GB3wjCJfl9PgbiWsM3b0Z5mJ0+3VDk1e+WHgn2ug==",
+              "dependencies": []
+            },
+            {
+              "name": "dsh-context-ledger",
+              "version": "0.1.1",
+              "sha256": "ce71a0718eccb09139cff107a294e355d5fdf7c0bb74d2fc96b53d811a2b0777",
+              "integrity": "sha512-HPhuNjtMqcvT6wz4L+p2GOAkJMDkMVM4anvdrdGGUlXlrbZ5JK5O+2Fjq4IK8sR4KldPaysqCcxs1St8JRQapw==",
+              "dependencies": [
+                "js-yaml"
+              ]
+            },
+            {
+              "name": "js-yaml",
+              "version": "4.3.2",
+              "sha256": "849ea41e42215f86477e6a0e619106c6d51136ecdd7f7b5fff10e992eccb1169",
+              "integrity": "sha512-UmAjLbLV8UmK5n8ytQef6Z6sIzyrDabGvaKVeIVqLD+o3+YiTZd/aVjulBqDneqeNW7nXhzWohk19ag7WnjabQ==",
+              "dependencies": [
+                "argparse"
+              ]
+            }
+          ],
+          "installations": [
+            {
+              "id": "A",
+              "exitCode": 0,
+              "peerWarning": true
+            }
+          ],
+          "httpStatus": 200,
+          "checks": [
+            {
+              "id": "dismiss-first-run-dialogs",
+              "status": "pass"
+            },
+            {
+              "id": "open-plugin-list",
+              "status": "pass"
+            },
+            {
+              "id": "active-dsh-context-ledger",
+              "status": "pass"
+            },
+            {
+              "id": "absent-dsh-fish-home",
+              "status": "pass"
+            },
+            {
+              "id": "absent-dsh-fish-memory",
+              "status": "pass"
+            },
+            {
+              "id": "memory-settings-parameters",
+              "status": "skipped"
+            },
+            {
+              "id": "browser-uncaught-errors",
+              "status": "pass"
+            }
+          ],
+          "settingsObservation": null,
+          "dshExit": 0,
+          "blockedHostFetches": 0,
+          "cleanup": {
+            "status": "passed",
+            "forced": false,
+            "ownedProcessesRemaining": 0,
+            "rootRemoved": true,
+            "ports": [
+              {
+                "kind": "dsh-http",
+                "result": "ECONNREFUSED"
+              },
+              {
+                "kind": "playwright-control-ws",
+                "result": "ECONNREFUSED"
+              }
+            ]
+          },
+          "privateScreenshotDigests": [
+            {
+              "check": "open-plugin-list",
+              "sha256": "9ec839da6119312d302a68a598eb8a723896f39325de5879bc3181f89576a5be"
+            },
+            {
+              "check": "active-dsh-context-ledger",
+              "sha256": "919b0afb11325893cbd8eb7fc4e71d8a7f68b5a585f349c02824437206dd57f6"
+            }
+          ]
+        },
+        {
+          "group": "B",
+          "repeat": 2,
+          "status": "pass",
+          "fingerprint": null,
+          "actualBundles": [
+            "@deepseek-ai/dsh-base",
+            "@deepseek-ai/dsh-web-app",
+            "dsh-fish-memory"
+          ],
+          "lockSha256": "a63d02f24154f0e48658f4120ae3055b7444cc0e31efbffc16bb157287c95f63",
+          "graph": [
+            {
+              "name": "dsh-fish-memory",
+              "version": "1.6.0",
+              "sha256": "b193f37f595b5f7a1e9c761ca8d2cdb237607effd994cbb9dcc287914838097f",
+              "integrity": "sha512-iGHWD8OT4w/p2R8yjzr1vbA/cfdem+7WEo1RnzeLPSZ6ZAgK51vcNxwkkyB1cxtX2dl6WzwidBVW9X08ArHobA==",
+              "dependencies": []
+            }
+          ],
+          "installations": [
+            {
+              "id": "B",
+              "exitCode": 0,
+              "peerWarning": false
+            }
+          ],
+          "httpStatus": 200,
+          "checks": [
+            {
+              "id": "dismiss-first-run-dialogs",
+              "status": "pass"
+            },
+            {
+              "id": "open-plugin-list",
+              "status": "pass"
+            },
+            {
+              "id": "absent-dsh-context-ledger",
+              "status": "pass"
+            },
+            {
+              "id": "absent-dsh-fish-home",
+              "status": "pass"
+            },
+            {
+              "id": "active-dsh-fish-memory",
+              "status": "pass"
+            },
+            {
+              "id": "memory-settings-parameters",
+              "status": "pass"
+            },
+            {
+              "id": "browser-uncaught-errors",
+              "status": "pass"
+            }
+          ],
+          "settingsObservation": {
+            "http": 200,
+            "sessions": 1,
+            "savedMemories": 0,
+            "parametersExpanded": true,
+            "displayedVersion": "1.6.0"
+          },
+          "dshExit": 0,
+          "blockedHostFetches": 3,
+          "cleanup": {
+            "status": "passed",
+            "forced": false,
+            "ownedProcessesRemaining": 0,
+            "rootRemoved": true,
+            "ports": [
+              {
+                "kind": "dsh-http",
+                "result": "ECONNREFUSED"
+              },
+              {
+                "kind": "playwright-control-ws",
+                "result": "ECONNREFUSED"
+              }
+            ]
+          },
+          "privateScreenshotDigests": [
+            {
+              "check": "open-plugin-list",
+              "sha256": "6e5c6a1eb7abd81f3b86d6843d9b545ac5ac1ec755ad5b73494cd3e03e56d051"
+            },
+            {
+              "check": "active-dsh-fish-memory",
+              "sha256": "c419c60340db4ef9aedb711ececcaefb05068e7188202d8fd7a9e5078fa24f00"
+            },
+            {
+              "check": "memory-settings-parameters",
+              "sha256": "0b1c65d316e2ecdc0937d83b006274947f2fa5744261580b732f807b41a1e98c"
+            }
+          ]
+        },
+        {
+          "group": "A+B",
+          "repeat": 2,
+          "status": "pass",
+          "fingerprint": null,
+          "actualBundles": [
+            "@deepseek-ai/dsh-base",
+            "@deepseek-ai/dsh-web-app",
+            "dsh-context-ledger",
+            "dsh-fish-memory"
+          ],
+          "lockSha256": "4449b61c277c9475ff863b88fca9a9c00ad231928a5f69318c32950d3bc1bad6",
+          "graph": [
+            {
+              "name": "argparse",
+              "version": "2.0.1",
+              "sha256": "1eeab48f4a303ba31d823955470e55d2dbe30d65066dd653c32dff2c5335daa4",
+              "integrity": "sha512-HqOxpBnL5+HAMWxh/beeeojfzDBL9HoP2nGhiSfMDX87k5GB3wjCJfl9PgbiWsM3b0Z5mJ0+3VDk1e+WHgn2ug==",
+              "dependencies": []
+            },
+            {
+              "name": "dsh-context-ledger",
+              "version": "0.1.1",
+              "sha256": "ce71a0718eccb09139cff107a294e355d5fdf7c0bb74d2fc96b53d811a2b0777",
+              "integrity": "sha512-HPhuNjtMqcvT6wz4L+p2GOAkJMDkMVM4anvdrdGGUlXlrbZ5JK5O+2Fjq4IK8sR4KldPaysqCcxs1St8JRQapw==",
+              "dependencies": [
+                "js-yaml"
+              ]
+            },
+            {
+              "name": "dsh-fish-memory",
+              "version": "1.6.0",
+              "sha256": "b193f37f595b5f7a1e9c761ca8d2cdb237607effd994cbb9dcc287914838097f",
+              "integrity": "sha512-iGHWD8OT4w/p2R8yjzr1vbA/cfdem+7WEo1RnzeLPSZ6ZAgK51vcNxwkkyB1cxtX2dl6WzwidBVW9X08ArHobA==",
+              "dependencies": []
+            },
+            {
+              "name": "js-yaml",
+              "version": "4.3.2",
+              "sha256": "849ea41e42215f86477e6a0e619106c6d51136ecdd7f7b5fff10e992eccb1169",
+              "integrity": "sha512-UmAjLbLV8UmK5n8ytQef6Z6sIzyrDabGvaKVeIVqLD+o3+YiTZd/aVjulBqDneqeNW7nXhzWohk19ag7WnjabQ==",
+              "dependencies": [
+                "argparse"
+              ]
+            }
+          ],
+          "installations": [
+            {
+              "id": "A",
+              "exitCode": 0,
+              "peerWarning": true
+            },
+            {
+              "id": "B",
+              "exitCode": 0,
+              "peerWarning": true
+            }
+          ],
+          "httpStatus": 200,
+          "checks": [
+            {
+              "id": "dismiss-first-run-dialogs",
+              "status": "pass"
+            },
+            {
+              "id": "open-plugin-list",
+              "status": "pass"
+            },
+            {
+              "id": "active-dsh-context-ledger",
+              "status": "pass"
+            },
+            {
+              "id": "absent-dsh-fish-home",
+              "status": "pass"
+            },
+            {
+              "id": "active-dsh-fish-memory",
+              "status": "pass"
+            },
+            {
+              "id": "memory-settings-parameters",
+              "status": "pass"
+            },
+            {
+              "id": "browser-uncaught-errors",
+              "status": "pass"
+            }
+          ],
+          "settingsObservation": {
+            "http": 200,
+            "sessions": 1,
+            "savedMemories": 0,
+            "parametersExpanded": true,
+            "displayedVersion": "1.6.0"
+          },
+          "dshExit": 0,
+          "blockedHostFetches": 3,
+          "cleanup": {
+            "status": "passed",
+            "forced": false,
+            "ownedProcessesRemaining": 0,
+            "rootRemoved": true,
+            "ports": [
+              {
+                "kind": "dsh-http",
+                "result": "ECONNREFUSED"
+              },
+              {
+                "kind": "playwright-control-ws",
+                "result": "ECONNREFUSED"
+              }
+            ]
+          },
+          "privateScreenshotDigests": [
+            {
+              "check": "open-plugin-list",
+              "sha256": "9d482a3509041acc0eb35e87c7bd0517696172d4c32762d525a43ad9a225ed3d"
+            },
+            {
+              "check": "active-dsh-context-ledger",
+              "sha256": "1bc2af172c776a5694633311f305aa34a7fcd0caa6a8e35b5b41d5076372d637"
+            },
+            {
+              "check": "active-dsh-fish-memory",
+              "sha256": "d442cd182388e660bc91a4151df7301354cce9615770894aeca2995cf479ebd8"
+            },
+            {
+              "check": "memory-settings-parameters",
+              "sha256": "0b1c65d316e2ecdc0937d83b006274947f2fa5744261580b732f807b41a1e98c"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
