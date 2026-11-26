@@ -1,0 +1,15 @@
+{
+  "name": "dsh-combolab",
+  "version": "0.2.2",
+  "private": true,
+  "description": "Offline ComboLab cases and evidence for the isolated DSH Web viewer",
+  "type": "module",
+  "exports": { ".": "./index.js", "./client": "./client.js", "./package.json": "./package.json" },
+  "files": ["index.js", "client.js", "cases.js", "report-store.js", "routes.js", "run-manager.js", "cordis.patch.yml"],
+  "engines": { "dsh": "0.2.1-rc.5 || 0.2.2-rc.4 || 0.2.2-rc.5" },
+  "dsh": {
+    "compatibility": { "dsh": "0.2.1-rc.5 || 0.2.2-rc.4 || 0.2.2-rc.5", "profiles": ["web"] },
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": { "platform": "web", "inject": ["ui-settings", "ui-slots"] }
+  }
+}
